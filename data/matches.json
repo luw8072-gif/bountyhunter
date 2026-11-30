@@ -1,6 +1,6 @@
 [
   {
-    "id": "BH-000131",
+    "id": "BH-000139",
     "title": "[Bounty] bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames ",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4378",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -15,13 +15,13 @@
     "comments": 4,
     "created_at": "2026-11-20T15:40:29Z",
     "updated_at": "2026-11-29T06:00:54Z",
-    "scanned_at": "2026-11-30T10:05:05.792998+00:00",
+    "scanned_at": "2026-11-30T23:30:46.998415+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000108",
+    "id": "BH-000116",
     "title": "[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across exception",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -36,13 +36,13 @@
     "comments": 4,
     "created_at": "2026-11-22T11:46:54Z",
     "updated_at": "2026-11-29T06:23:03Z",
-    "scanned_at": "2026-11-30T10:05:05.791936+00:00",
+    "scanned_at": "2026-11-30T23:30:46.997024+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000129",
+    "id": "BH-000137",
     "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -57,13 +57,13 @@
     "comments": 3,
     "created_at": "2026-11-20T15:40:30Z",
     "updated_at": "2026-11-29T17:25:13Z",
-    "scanned_at": "2026-11-30T10:05:05.792986+00:00",
+    "scanned_at": "2026-11-30T23:30:46.998402+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000004",
+    "id": "BH-000012",
     "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -78,13 +78,13 @@
     "comments": 3,
     "created_at": "2026-11-29T22:42:44Z",
     "updated_at": "2026-11-30T00:36:37Z",
-    "scanned_at": "2026-11-30T10:03:50.782533+00:00",
+    "scanned_at": "2026-11-30T23:29:34.008193+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000049",
+    "id": "BH-000058",
     "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -99,34 +99,13 @@
     "comments": 3,
     "created_at": "2026-11-24T23:39:12Z",
     "updated_at": "2026-11-29T06:02:22Z",
-    "scanned_at": "2026-11-30T10:03:50.784241+00:00",
+    "scanned_at": "2026-11-30T23:29:34.010558+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000132",
-    "title": "[Bounty] bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope ",
-    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4376",
-    "repo": "zhangjiayang6835-cyber/bounty-plaza",
-    "number": 4376,
-    "labels": [
-      "bounty",
-      "real"
-    ],
-    "language": "unknown",
-    "amount_usd": 175,
-    "state": "open",
-    "comments": 3,
-    "created_at": "2026-11-20T15:40:28Z",
-    "updated_at": "2026-11-29T06:01:24Z",
-    "scanned_at": "2026-11-30T10:05:05.793004+00:00",
-    "status": "new",
-    "_score": 33.0,
-    "tier": "B"
-  },
-  {
-    "id": "BH-000003",
+    "id": "BH-000013",
     "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -141,13 +120,13 @@
     "comments": 2,
     "created_at": "2026-11-29T22:42:44Z",
     "updated_at": "2026-11-30T02:54:04Z",
-    "scanned_at": "2026-11-30T10:03:50.782525+00:00",
+    "scanned_at": "2026-11-30T23:29:34.008200+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000130",
+    "id": "BH-000138",
     "title": "[Bounty] [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` bran",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4377",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -162,13 +141,13 @@
     "comments": 2,
     "created_at": "2026-11-20T15:40:29Z",
     "updated_at": "2026-11-29T06:00:52Z",
-    "scanned_at": "2026-11-30T10:05:05.792992+00:00",
+    "scanned_at": "2026-11-30T23:30:46.998409+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000107",
+    "id": "BH-000115",
     "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -183,13 +162,13 @@
     "comments": 4,
     "created_at": "2026-11-22T11:46:55Z",
     "updated_at": "2026-11-29T06:27:59Z",
-    "scanned_at": "2026-11-30T10:05:05.791929+00:00",
+    "scanned_at": "2026-11-30T23:30:46.997016+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000046",
+    "id": "BH-000055",
     "title": "[Bounty] Bounty program: community detection/DLP rules with corpus fixtures",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4400",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -204,7 +183,7 @@
     "comments": 2,
     "created_at": "2026-11-25T16:08:24Z",
     "updated_at": "2026-11-29T06:00:38Z",
-    "scanned_at": "2026-11-30T10:03:50.784126+00:00",
+    "scanned_at": "2026-11-30T23:29:34.010393+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
