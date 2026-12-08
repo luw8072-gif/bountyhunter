@@ -1,27 +1,6 @@
 [
   {
-    "id": "BH-000039",
-    "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
-    "repo": "zhangjiayang6835-cyber/bounty-plaza",
-    "number": 4422,
-    "labels": [
-      "bounty",
-      "real"
-    ],
-    "language": "unknown",
-    "amount_usd": 975,
-    "state": "open",
-    "comments": 2,
-    "created_at": "2026-12-06T08:16:35Z",
-    "updated_at": "2026-12-06T17:18:14Z",
-    "scanned_at": "2026-12-07T11:50:45.261766+00:00",
-    "status": "new",
-    "_score": 43.0,
-    "tier": "B"
-  },
-  {
-    "id": "BH-000040",
+    "id": "BH-000045",
     "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -36,13 +15,34 @@
     "comments": 2,
     "created_at": "2026-12-06T08:16:35Z",
     "updated_at": "2026-12-07T03:07:51Z",
-    "scanned_at": "2026-12-07T11:50:45.261818+00:00",
+    "scanned_at": "2026-12-08T00:57:35.618097+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
   },
   {
-    "id": "BH-000041",
+    "id": "BH-000046",
+    "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+    "repo": "zhangjiayang6835-cyber/bounty-plaza",
+    "number": 4422,
+    "labels": [
+      "bounty",
+      "real"
+    ],
+    "language": "unknown",
+    "amount_usd": 975,
+    "state": "open",
+    "comments": 2,
+    "created_at": "2026-12-06T08:16:35Z",
+    "updated_at": "2026-12-06T17:18:14Z",
+    "scanned_at": "2026-12-08T00:57:35.618266+00:00",
+    "status": "new",
+    "_score": 43.0,
+    "tier": "B"
+  },
+  {
+    "id": "BH-000047",
     "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -57,13 +57,13 @@
     "comments": 3,
     "created_at": "2026-12-06T08:16:34Z",
     "updated_at": "2026-12-06T17:18:15Z",
-    "scanned_at": "2026-12-07T11:50:45.261868+00:00",
+    "scanned_at": "2026-12-08T00:57:35.618384+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
   },
   {
-    "id": "BH-000058",
+    "id": "BH-000062",
     "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -86,13 +86,13 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:12Z",
     "updated_at": "2026-12-05T15:58:04Z",
-    "scanned_at": "2026-12-07T11:50:45.262417+00:00",
+    "scanned_at": "2026-12-08T00:57:35.619445+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
   },
   {
-    "id": "BH-000059",
+    "id": "BH-000063",
     "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -115,13 +115,13 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:10Z",
     "updated_at": "2026-12-05T16:00:09Z",
-    "scanned_at": "2026-12-07T11:50:45.262432+00:00",
+    "scanned_at": "2026-12-08T00:57:35.619501+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
   },
   {
-    "id": "BH-000056",
+    "id": "BH-000060",
     "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -144,13 +144,13 @@
     "comments": 6,
     "created_at": "2026-12-05T01:10:14Z",
     "updated_at": "2026-12-06T17:18:30Z",
-    "scanned_at": "2026-12-07T11:50:45.262385+00:00",
+    "scanned_at": "2026-12-08T00:57:35.619411+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
   },
   {
-    "id": "BH-000057",
+    "id": "BH-000061",
     "title": "[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -173,13 +173,13 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:13Z",
     "updated_at": "2026-12-06T17:18:32Z",
-    "scanned_at": "2026-12-07T11:50:45.262399+00:00",
+    "scanned_at": "2026-12-08T00:57:35.619429+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
   },
   {
-    "id": "BH-000055",
+    "id": "BH-000059",
     "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -201,13 +201,13 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:15Z",
     "updated_at": "2026-12-06T17:18:29Z",
-    "scanned_at": "2026-12-07T11:50:45.262369+00:00",
+    "scanned_at": "2026-12-08T00:57:35.619391+00:00",
     "status": "new",
     "_score": 33.6,
     "tier": "B"
   },
   {
-    "id": "BH-000092",
+    "id": "BH-000093",
     "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -222,13 +222,13 @@
     "comments": 4,
     "created_at": "2026-11-29T22:42:44Z",
     "updated_at": "2026-12-06T19:40:05Z",
-    "scanned_at": "2026-12-07T11:51:59.226291+00:00",
+    "scanned_at": "2026-12-08T00:58:49.562683+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000109",
+    "id": "BH-000100",
     "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -243,13 +243,13 @@
     "comments": 3,
     "created_at": "2026-11-24T23:39:12Z",
     "updated_at": "2026-11-29T06:02:22Z",
-    "scanned_at": "2026-12-07T11:51:59.227089+00:00",
+    "scanned_at": "2026-12-08T00:58:49.562976+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000093",
+    "id": "BH-000092",
     "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -264,13 +264,13 @@
     "comments": 3,
     "created_at": "2026-11-29T22:42:44Z",
     "updated_at": "2026-12-06T19:40:04Z",
-    "scanned_at": "2026-12-07T11:51:59.226300+00:00",
+    "scanned_at": "2026-12-08T00:58:49.562672+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000108",
+    "id": "BH-000099",
     "title": "[Bounty] Bounty program: community detection/DLP rules with corpus fixtures",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4400",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -285,7 +285,7 @@
     "comments": 3,
     "created_at": "2026-11-25T16:08:24Z",
     "updated_at": "2026-12-04T15:58:17Z",
-    "scanned_at": "2026-12-07T11:51:59.227083+00:00",
+    "scanned_at": "2026-12-08T00:58:49.562969+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
