@@ -1,6 +1,6 @@
 [
   {
-    "id": "BH-000096",
+    "id": "BH-000097",
     "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -15,13 +15,13 @@
     "comments": 2,
     "created_at": "2026-12-06T08:16:35Z",
     "updated_at": "2026-12-08T04:58:52Z",
-    "scanned_at": "2026-12-11T21:10:48.622587+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150261+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
   },
   {
-    "id": "BH-000097",
+    "id": "BH-000098",
     "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -36,13 +36,13 @@
     "comments": 2,
     "created_at": "2026-12-06T08:16:35Z",
     "updated_at": "2026-12-06T17:18:14Z",
-    "scanned_at": "2026-12-11T21:10:48.622758+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150369+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
   },
   {
-    "id": "BH-000098",
+    "id": "BH-000099",
     "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -57,13 +57,13 @@
     "comments": 2,
     "created_at": "2026-12-06T08:16:34Z",
     "updated_at": "2026-12-08T01:24:36Z",
-    "scanned_at": "2026-12-11T21:10:48.622918+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150481+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
   },
   {
-    "id": "BH-000107",
+    "id": "BH-000108",
     "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -86,13 +86,13 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:12Z",
     "updated_at": "2026-12-05T15:58:04Z",
-    "scanned_at": "2026-12-11T21:10:48.623343+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150851+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
   },
   {
-    "id": "BH-000108",
+    "id": "BH-000109",
     "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -115,13 +115,13 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:10Z",
     "updated_at": "2026-12-05T16:00:09Z",
-    "scanned_at": "2026-12-11T21:10:48.623373+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150877+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
   },
   {
-    "id": "BH-000105",
+    "id": "BH-000106",
     "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -144,13 +144,13 @@
     "comments": 6,
     "created_at": "2026-12-05T01:10:14Z",
     "updated_at": "2026-12-06T17:18:30Z",
-    "scanned_at": "2026-12-11T21:10:48.623283+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150795+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
   },
   {
-    "id": "BH-000106",
+    "id": "BH-000107",
     "title": "[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -173,34 +173,13 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:13Z",
     "updated_at": "2026-12-06T17:18:32Z",
-    "scanned_at": "2026-12-11T21:10:48.623312+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150822+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
   },
   {
-    "id": "BH-000011",
-    "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
-    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
-    "repo": "zhangjiayang6835-cyber/bounty-plaza",
-    "number": 4426,
-    "labels": [
-      "bounty",
-      "real"
-    ],
-    "language": "unknown",
-    "amount_usd": 300,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-10T05:26:39Z",
-    "updated_at": "2026-12-10T05:37:40Z",
-    "scanned_at": "2026-12-11T21:09:34.739665+00:00",
-    "status": "new",
-    "_score": 35.0,
-    "tier": "B"
-  },
-  {
-    "id": "BH-000104",
+    "id": "BH-000105",
     "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -222,13 +201,13 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:15Z",
     "updated_at": "2026-12-06T17:18:29Z",
-    "scanned_at": "2026-12-11T21:10:48.623251+00:00",
+    "scanned_at": "2026-12-12T11:18:03.150767+00:00",
     "status": "new",
     "_score": 33.6,
     "tier": "B"
   },
   {
-    "id": "BH-000009",
+    "id": "BH-000011",
     "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -243,13 +222,13 @@
     "comments": 2,
     "created_at": "2026-12-10T21:14:25Z",
     "updated_at": "2026-12-11T17:39:53Z",
-    "scanned_at": "2026-12-11T21:09:34.739634+00:00",
+    "scanned_at": "2026-12-12T11:16:50.971293+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000010",
+    "id": "BH-000012",
     "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
     "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
     "repo": "alfrexo95/bounty-bot",
@@ -264,13 +243,34 @@
     "comments": 3,
     "created_at": "2026-12-10T09:07:51Z",
     "updated_at": "2026-12-11T01:57:46Z",
-    "scanned_at": "2026-12-11T21:09:34.739649+00:00",
+    "scanned_at": "2026-12-12T11:16:50.971307+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000015",
+    "id": "BH-000013",
+    "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+    "repo": "zhangjiayang6835-cyber/bounty-plaza",
+    "number": 4426,
+    "labels": [
+      "bounty",
+      "real"
+    ],
+    "language": "unknown",
+    "amount_usd": 300,
+    "state": "open",
+    "comments": 1,
+    "created_at": "2026-12-10T05:26:39Z",
+    "updated_at": "2026-12-12T08:56:45Z",
+    "scanned_at": "2026-12-12T11:16:50.971321+00:00",
+    "status": "new",
+    "_score": 33.0,
+    "tier": "B"
+  },
+  {
+    "id": "BH-000017",
     "title": "[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
     "url": "https://github.com/tenstorrent/tt-metal/issues/69167",
     "repo": "tenstorrent/tt-metal",
@@ -285,13 +285,13 @@
     "comments": 3,
     "created_at": "2026-12-09T21:10:17Z",
     "updated_at": "2026-12-11T15:17:17Z",
-    "scanned_at": "2026-12-11T21:09:34.739814+00:00",
+    "scanned_at": "2026-12-12T11:16:50.971446+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000112",
+    "id": "BH-000113",
     "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -306,7 +306,7 @@
     "comments": 4,
     "created_at": "2026-11-29T22:42:44Z",
     "updated_at": "2026-12-06T19:40:05Z",
-    "scanned_at": "2026-12-11T21:10:48.623567+00:00",
+    "scanned_at": "2026-12-12T11:18:03.151011+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
@@ -327,13 +327,13 @@
     "comments": 3,
     "created_at": "2026-11-24T23:39:12Z",
     "updated_at": "2026-11-29T06:02:22Z",
-    "scanned_at": "2026-12-11T21:10:48.624115+00:00",
+    "scanned_at": "2026-12-12T11:18:03.151320+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
   },
   {
-    "id": "BH-000111",
+    "id": "BH-000112",
     "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -348,7 +348,7 @@
     "comments": 3,
     "created_at": "2026-11-29T22:42:44Z",
     "updated_at": "2026-12-06T19:40:04Z",
-    "scanned_at": "2026-12-11T21:10:48.623557+00:00",
+    "scanned_at": "2026-12-12T11:18:03.151002+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
@@ -369,7 +369,7 @@
     "comments": 3,
     "created_at": "2026-11-25T16:08:24Z",
     "updated_at": "2026-12-04T15:58:17Z",
-    "scanned_at": "2026-12-11T21:10:48.624106+00:00",
+    "scanned_at": "2026-12-12T11:18:03.151312+00:00",
     "status": "new",
     "_score": 33.0,
     "tier": "B"
