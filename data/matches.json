@@ -1,27 +1,5 @@
 [
   {
-    "id": "BH-000009",
-    "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
-    "url": "https://github.com/Directcode2/floky-board/issues/113",
-    "repo": "Directcode2/floky-board",
-    "number": 113,
-    "labels": [
-      "bounty",
-      "open",
-      "lang:python"
-    ],
-    "language": "python",
-    "amount_usd": 200,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-18T13:26:01Z",
-    "updated_at": "2026-12-18T19:42:03Z",
-    "scanned_at": "2026-12-19T13:26:23.852045+00:00",
-    "status": "new",
-    "_score": 55.0,
-    "tier": "A"
-  },
-  {
     "id": "BH-000170",
     "title": "[Bounty $1,000] fix(validator): correct checkpoint boundary calculation for seq=256 in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/46",
@@ -45,7 +23,7 @@
     "comments": 4,
     "created_at": "2026-11-07T18:03:21Z",
     "updated_at": "2026-11-10T10:08:34Z",
-    "scanned_at": "2026-12-19T13:26:34.433843+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686256+00:00",
     "status": "new",
     "_score": 53.8,
     "tier": "A"
@@ -74,7 +52,7 @@
     "comments": 3,
     "created_at": "2026-11-07T13:20:03Z",
     "updated_at": "2026-11-08T13:03:53Z",
-    "scanned_at": "2026-12-19T13:26:34.433864+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686298+00:00",
     "status": "new",
     "_score": 53.8,
     "tier": "A"
@@ -103,7 +81,7 @@
     "comments": 2,
     "created_at": "2026-11-07T13:19:58Z",
     "updated_at": "2026-11-12T09:53:18Z",
-    "scanned_at": "2026-12-19T13:26:34.433903+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686375+00:00",
     "status": "new",
     "_score": 53.8,
     "tier": "A"
@@ -132,7 +110,7 @@
     "comments": 2,
     "created_at": "2026-11-07T11:43:31Z",
     "updated_at": "2026-11-10T10:08:50Z",
-    "scanned_at": "2026-12-19T13:26:34.433963+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686494+00:00",
     "status": "new",
     "_score": 53.8,
     "tier": "A"
@@ -161,7 +139,7 @@
     "comments": 1,
     "created_at": "2026-11-07T18:03:20Z",
     "updated_at": "2026-11-10T10:09:02Z",
-    "scanned_at": "2026-12-19T13:26:34.433850+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686270+00:00",
     "status": "new",
     "_score": 53.5,
     "tier": "A"
@@ -190,9 +168,31 @@
     "comments": 1,
     "created_at": "2026-11-07T11:43:30Z",
     "updated_at": "2026-11-10T10:09:07Z",
-    "scanned_at": "2026-12-19T13:26:34.433969+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686507+00:00",
     "status": "new",
     "_score": 53.5,
+    "tier": "A"
+  },
+  {
+    "id": "BH-000009",
+    "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
+    "url": "https://github.com/Directcode2/floky-board/issues/113",
+    "repo": "Directcode2/floky-board",
+    "number": 113,
+    "labels": [
+      "bounty",
+      "open",
+      "lang:python"
+    ],
+    "language": "python",
+    "amount_usd": 200,
+    "state": "open",
+    "comments": 1,
+    "created_at": "2026-12-18T13:26:01Z",
+    "updated_at": "2026-12-19T13:30:48Z",
+    "scanned_at": "2026-12-19T17:45:01.235671+00:00",
+    "status": "new",
+    "_score": 53.0,
     "tier": "A"
   },
   {
@@ -209,32 +209,10 @@
     "language": "python",
     "amount_usd": 100,
     "state": "open",
-    "comments": 1,
+    "comments": 2,
     "created_at": "2026-12-18T13:26:03Z",
-    "updated_at": "2026-12-18T19:43:10Z",
-    "scanned_at": "2026-12-19T13:26:23.852039+00:00",
-    "status": "new",
-    "_score": 53.0,
-    "tier": "A"
-  },
-  {
-    "id": "BH-000102",
-    "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi",
-    "url": "https://github.com/digitopia376-sketch/bounty-board/issues/39",
-    "repo": "digitopia376-sketch/bounty-board",
-    "number": 39,
-    "labels": [
-      "bounty",
-      "lang:python",
-      "open"
-    ],
-    "language": "python",
-    "amount_usd": 100,
-    "state": "open",
-    "comments": 1,
-    "created_at": "2026-12-16T16:11:05Z",
-    "updated_at": "2026-12-16T16:38:54Z",
-    "scanned_at": "2026-12-19T13:26:30.485919+00:00",
+    "updated_at": "2026-12-19T13:30:35Z",
+    "scanned_at": "2026-12-19T17:45:01.235659+00:00",
     "status": "new",
     "_score": 53.0,
     "tier": "A"
@@ -263,7 +241,7 @@
     "comments": 4,
     "created_at": "2026-11-10T11:32:10Z",
     "updated_at": "2026-12-04T15:36:46Z",
-    "scanned_at": "2026-12-19T13:26:34.433592+00:00",
+    "scanned_at": "2026-12-19T17:45:10.685757+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -292,7 +270,7 @@
     "comments": 4,
     "created_at": "2026-11-10T11:32:06Z",
     "updated_at": "2026-12-04T15:40:34Z",
-    "scanned_at": "2026-12-19T13:26:34.433615+00:00",
+    "scanned_at": "2026-12-19T17:45:10.685798+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -320,7 +298,7 @@
     "comments": 1,
     "created_at": "2026-11-10T11:32:08Z",
     "updated_at": "2026-11-16T11:42:38Z",
-    "scanned_at": "2026-12-19T13:26:34.433606+00:00",
+    "scanned_at": "2026-12-19T17:45:10.685784+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -348,7 +326,7 @@
     "comments": 2,
     "created_at": "2026-11-10T11:32:09Z",
     "updated_at": "2026-11-13T02:07:08Z",
-    "scanned_at": "2026-12-19T13:26:34.433599+00:00",
+    "scanned_at": "2026-12-19T17:45:10.685771+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -376,7 +354,7 @@
     "comments": 3,
     "created_at": "2026-11-07T18:03:24Z",
     "updated_at": "2026-11-10T05:26:20Z",
-    "scanned_at": "2026-12-19T13:26:34.433821+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686212+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -404,7 +382,7 @@
     "comments": 3,
     "created_at": "2026-11-07T18:03:19Z",
     "updated_at": "2026-11-10T05:36:48Z",
-    "scanned_at": "2026-12-19T13:26:34.433857+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686284+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -432,7 +410,7 @@
     "comments": 1,
     "created_at": "2026-11-07T18:03:22Z",
     "updated_at": "2026-11-10T10:09:03Z",
-    "scanned_at": "2026-12-19T13:26:34.433836+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686242+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -460,7 +438,7 @@
     "comments": 4,
     "created_at": "2026-11-07T13:20:02Z",
     "updated_at": "2026-11-10T05:43:02Z",
-    "scanned_at": "2026-12-19T13:26:34.433871+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686311+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -487,7 +465,7 @@
     "comments": 2,
     "created_at": "2026-11-07T05:59:43Z",
     "updated_at": "2026-11-10T10:09:06Z",
-    "scanned_at": "2026-12-19T13:26:34.433982+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686534+00:00",
     "status": "new",
     "_score": 51.1,
     "tier": "A"
@@ -516,7 +494,7 @@
     "comments": 5,
     "created_at": "2026-11-07T18:03:23Z",
     "updated_at": "2026-11-18T18:42:57Z",
-    "scanned_at": "2026-12-19T13:26:34.433829+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686228+00:00",
     "status": "new",
     "_score": 50.8,
     "tier": "A"
@@ -537,7 +515,7 @@
     "comments": 0,
     "created_at": "2026-12-17T09:19:08Z",
     "updated_at": "2026-12-17T10:13:05Z",
-    "scanned_at": "2026-12-19T13:26:23.852203+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235971+00:00",
     "status": "new",
     "_score": 45.0,
     "tier": "A"
@@ -566,7 +544,7 @@
     "comments": 1,
     "created_at": "2026-11-07T11:43:29Z",
     "updated_at": "2026-11-10T10:09:09Z",
-    "scanned_at": "2026-12-19T13:26:34.433976+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686522+00:00",
     "status": "new",
     "_score": 43.8,
     "tier": "B"
@@ -587,7 +565,7 @@
     "comments": 1,
     "created_at": "2026-12-18T15:39:50Z",
     "updated_at": "2026-12-18T18:26:28Z",
-    "scanned_at": "2026-12-19T13:26:23.851950+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235494+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
@@ -608,7 +586,7 @@
     "comments": 1,
     "created_at": "2026-12-17T15:55:04Z",
     "updated_at": "2026-12-18T09:01:06Z",
-    "scanned_at": "2026-12-19T13:26:23.852118+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235821+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
@@ -629,7 +607,7 @@
     "comments": 1,
     "created_at": "2026-12-17T09:19:09Z",
     "updated_at": "2026-12-18T03:14:26Z",
-    "scanned_at": "2026-12-19T13:26:23.852197+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235959+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
@@ -648,10 +626,10 @@
     "language": "python",
     "amount_usd": 50,
     "state": "open",
-    "comments": 1,
+    "comments": 2,
     "created_at": "2026-12-18T13:25:58Z",
-    "updated_at": "2026-12-18T19:50:26Z",
-    "scanned_at": "2026-12-19T13:26:23.852051+00:00",
+    "updated_at": "2026-12-19T13:31:01Z",
+    "scanned_at": "2026-12-19T17:45:01.235684+00:00",
     "status": "new",
     "_score": 43.0,
     "tier": "B"
@@ -679,7 +657,7 @@
     "comments": 4,
     "created_at": "2026-11-07T05:59:41Z",
     "updated_at": "2026-11-11T20:56:30Z",
-    "scanned_at": "2026-12-19T13:26:34.433988+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686547+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
@@ -708,7 +686,7 @@
     "comments": 2,
     "created_at": "2026-11-07T05:59:36Z",
     "updated_at": "2026-11-10T10:09:10Z",
-    "scanned_at": "2026-12-19T13:26:34.433995+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686560+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
@@ -737,7 +715,7 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:12Z",
     "updated_at": "2026-12-05T15:58:04Z",
-    "scanned_at": "2026-12-19T13:26:34.432649+00:00",
+    "scanned_at": "2026-12-19T17:45:10.683834+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
@@ -766,7 +744,7 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:10Z",
     "updated_at": "2026-12-05T16:00:09Z",
-    "scanned_at": "2026-12-19T13:26:34.432663+00:00",
+    "scanned_at": "2026-12-19T17:45:10.683901+00:00",
     "status": "new",
     "_score": 41.1,
     "tier": "B"
@@ -794,7 +772,7 @@
     "comments": 5,
     "created_at": "2026-11-07T13:19:57Z",
     "updated_at": "2026-11-29T08:30:04Z",
-    "scanned_at": "2026-12-19T13:26:34.433910+00:00",
+    "scanned_at": "2026-12-19T17:45:10.686388+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
@@ -823,7 +801,7 @@
     "comments": 6,
     "created_at": "2026-12-05T01:10:14Z",
     "updated_at": "2026-12-06T17:18:30Z",
-    "scanned_at": "2026-12-19T13:26:34.432616+00:00",
+    "scanned_at": "2026-12-19T17:45:10.683778+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
@@ -852,13 +830,13 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:13Z",
     "updated_at": "2026-12-06T17:18:32Z",
-    "scanned_at": "2026-12-19T13:26:34.432633+00:00",
+    "scanned_at": "2026-12-19T17:45:10.683806+00:00",
     "status": "new",
     "_score": 38.1,
     "tier": "B"
   },
   {
-    "id": "BH-000028",
+    "id": "BH-000035",
     "title": "runArena consumes the scenario's fire cell, changing seed 42's shock from 0.005 to 0 on rerun",
     "url": "https://github.com/its-not-rocket-science/ananke/issues/211",
     "repo": "its-not-rocket-science/ananke",
@@ -872,7 +850,7 @@
     "comments": 0,
     "created_at": "2026-12-19T11:46:26Z",
     "updated_at": "2026-12-19T11:58:54Z",
-    "scanned_at": "2026-12-19T13:26:30.481025+00:00",
+    "scanned_at": "2026-12-19T17:45:07.226761+00:00",
     "status": "new",
     "_score": 37.7,
     "tier": "B"
@@ -893,7 +871,7 @@
     "comments": 3,
     "created_at": "2026-11-10T22:23:18Z",
     "updated_at": "2026-12-04T15:57:42Z",
-    "scanned_at": "2026-12-19T13:26:34.433582+00:00",
+    "scanned_at": "2026-12-19T17:45:10.685741+00:00",
     "status": "new",
     "_score": 37.5,
     "tier": "B"
@@ -914,7 +892,7 @@
     "comments": 0,
     "created_at": "2026-12-17T09:19:06Z",
     "updated_at": "2026-12-17T09:29:00Z",
-    "scanned_at": "2026-12-19T13:26:41.746890+00:00",
+    "scanned_at": "2026-12-19T17:45:18.903920+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -935,7 +913,7 @@
     "comments": 0,
     "created_at": "2026-12-17T09:19:11Z",
     "updated_at": "2026-12-17T10:29:38Z",
-    "scanned_at": "2026-12-19T13:26:23.852152+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235912+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -956,7 +934,7 @@
     "comments": 0,
     "created_at": "2026-12-17T09:19:10Z",
     "updated_at": "2026-12-17T10:28:33Z",
-    "scanned_at": "2026-12-19T13:26:23.852163+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235936+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -977,7 +955,7 @@
     "comments": 0,
     "created_at": "2026-12-17T00:52:20Z",
     "updated_at": "2026-12-17T00:52:20Z",
-    "scanned_at": "2026-12-19T13:26:31.357834+00:00",
+    "scanned_at": "2026-12-19T17:45:08.021270+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -997,7 +975,7 @@
     "comments": 0,
     "created_at": "2026-12-17T00:48:25Z",
     "updated_at": "2026-12-17T00:59:00Z",
-    "scanned_at": "2026-12-19T13:26:31.357856+00:00",
+    "scanned_at": "2026-12-19T17:45:08.021314+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -1017,13 +995,13 @@
     "comments": 0,
     "created_at": "2026-12-17T00:46:50Z",
     "updated_at": "2026-12-17T00:57:46Z",
-    "scanned_at": "2026-12-19T13:26:31.357872+00:00",
+    "scanned_at": "2026-12-19T17:45:08.021348+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
   },
   {
-    "id": "BH-000095",
+    "id": "BH-000103",
     "title": "🎯 Bounty Alert: 30 New Opportunityies found",
     "url": "https://github.com/freedom-winds/BountyScout/issues/1499",
     "repo": "freedom-winds/BountyScout",
@@ -1037,13 +1015,13 @@
     "comments": 0,
     "created_at": "2026-12-16T22:53:28Z",
     "updated_at": "2026-12-16T23:33:45Z",
-    "scanned_at": "2026-12-19T13:26:30.485777+00:00",
+    "scanned_at": "2026-12-19T17:45:07.236378+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
   },
   {
-    "id": "BH-000112",
+    "id": "BH-000113",
     "title": "Bounty claim request — VS Code support for .mind files ($200)",
     "url": "https://github.com/star-ga/mind/issues/415",
     "repo": "star-ga/mind",
@@ -1055,13 +1033,13 @@
     "comments": 0,
     "created_at": "2026-12-19T06:37:31Z",
     "updated_at": "2026-12-19T06:37:31Z",
-    "scanned_at": "2026-12-19T13:26:31.357097+00:00",
+    "scanned_at": "2026-12-19T17:45:08.019701+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
   },
   {
-    "id": "BH-000113",
+    "id": "BH-000114",
     "title": "HTTPResponse.readlines(hint) drops unread lines between batches",
     "url": "https://github.com/urllib3/urllib3/issues/5449",
     "repo": "urllib3/urllib3",
@@ -1073,7 +1051,7 @@
     "comments": 0,
     "created_at": "2026-12-19T06:33:03Z",
     "updated_at": "2026-12-19T06:42:40Z",
-    "scanned_at": "2026-12-19T13:26:31.357146+00:00",
+    "scanned_at": "2026-12-19T17:45:08.019794+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -1094,13 +1072,13 @@
     "comments": 0,
     "created_at": "2026-12-18T15:39:49Z",
     "updated_at": "2026-12-18T15:51:42Z",
-    "scanned_at": "2026-12-19T13:26:23.851964+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235520+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
   },
   {
-    "id": "BH-000122",
+    "id": "BH-000123",
     "title": "[bounty] playground-gallery",
     "url": "https://github.com/bad-antics/lateralus-lang/issues/2290",
     "repo": "bad-antics/lateralus-lang",
@@ -1112,13 +1090,13 @@
     "comments": 0,
     "created_at": "2026-12-17T23:53:52Z",
     "updated_at": "2026-12-17T23:59:03Z",
-    "scanned_at": "2026-12-19T13:26:31.357649+00:00",
+    "scanned_at": "2026-12-19T17:45:08.020928+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
   },
   {
-    "id": "BH-000123",
+    "id": "BH-000124",
     "title": "[BOUNTY CLAIM] Keep simulated order book prices out of live mode when switching on the same symbol",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1580",
     "repo": "NoFxAiOS/nofx",
@@ -1130,7 +1108,7 @@
     "comments": 0,
     "created_at": "2026-12-17T20:25:47Z",
     "updated_at": "2026-12-17T20:43:18Z",
-    "scanned_at": "2026-12-19T13:26:31.357710+00:00",
+    "scanned_at": "2026-12-19T17:45:08.021073+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -1151,7 +1129,7 @@
     "comments": 0,
     "created_at": "2026-12-17T09:19:58Z",
     "updated_at": "2026-12-17T09:19:58Z",
-    "scanned_at": "2026-12-19T13:26:31.357746+00:00",
+    "scanned_at": "2026-12-19T17:45:08.021096+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -1172,7 +1150,7 @@
     "comments": 0,
     "created_at": "2026-12-17T09:19:11Z",
     "updated_at": "2026-12-17T10:30:46Z",
-    "scanned_at": "2026-12-19T13:26:23.852158+00:00",
+    "scanned_at": "2026-12-19T17:45:01.235924+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
@@ -1193,13 +1171,13 @@
     "comments": 0,
     "created_at": "2026-12-17T02:53:00Z",
     "updated_at": "2026-12-17T03:08:37Z",
-    "scanned_at": "2026-12-19T13:26:31.357788+00:00",
+    "scanned_at": "2026-12-19T17:45:08.021183+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
   },
   {
-    "id": "BH-000091",
+    "id": "BH-000099",
     "title": "🎯 Bounty Alert: 19 New Opportunityies found",
     "url": "https://github.com/freedom-winds/BountyScout/issues/1500",
     "repo": "freedom-winds/BountyScout",
@@ -1213,7 +1191,25 @@
     "comments": 0,
     "created_at": "2026-12-17T03:00:05Z",
     "updated_at": "2026-12-17T05:03:46Z",
-    "scanned_at": "2026-12-19T13:26:30.485640+00:00",
+    "scanned_at": "2026-12-19T17:45:07.236132+00:00",
+    "status": "new",
+    "_score": 35.0,
+    "tier": "B"
+  },
+  {
+    "id": "BH-000031",
+    "title": "[Bounty Proposal] Preserve all six invite characters when coaches paste a code with a leading space",
+    "url": "https://github.com/nick-transition/fitapp/issues/225",
+    "repo": "nick-transition/fitapp",
+    "number": 225,
+    "labels": [],
+    "language": "unknown",
+    "amount_usd": 100,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-19T13:55:56Z",
+    "updated_at": "2026-12-19T13:55:56Z",
+    "scanned_at": "2026-12-19T17:45:07.226092+00:00",
     "status": "new",
     "_score": 35.0,
     "tier": "B"
