@@ -1,6 +1,6 @@
 [
   {
-    "id": "BH-000026",
+    "id": "BH-000032",
     "title": "Priority 4 (GAP-3) dual-ledger (ETH + $6529) economics and sensitivity study at 0a1da09: competing-relayer cliff, rolling 03:20 ceiling, and multi-year decay",
     "url": "https://github.com/6529-Collections/6529-bridge/issues/15",
     "repo": "6529-Collections/6529-bridge",
@@ -9,14 +9,14 @@
     "language": "unknown",
     "amount_usd": 6529,
     "state": "open",
-    "comments": 0,
+    "comments": 3,
     "created_at": "2026-12-29T09:06:00Z",
-    "updated_at": "2026-12-29T09:22:46Z",
-    "scanned_at": "2026-12-29T11:49:56.649636+00:00",
+    "updated_at": "2026-12-29T13:49:23Z",
+    "scanned_at": "2026-12-29T19:22:39.441626+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000128",
+    "id": "BH-000129",
     "title": "[Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook against replay in src/business_chatbot_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/88",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -39,11 +39,11 @@
     "comments": 4,
     "created_at": "2026-11-10T11:32:10Z",
     "updated_at": "2026-12-04T15:36:46Z",
-    "scanned_at": "2026-12-29T11:50:03.147867+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796978+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000131",
+    "id": "BH-000132",
     "title": "[Bounty $1,500] audit(dex): resolve competing PR #77 vs PR #81 AMM fee-on-input divergence in src/quant_execution_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/85",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -66,11 +66,11 @@
     "comments": 4,
     "created_at": "2026-11-10T11:32:06Z",
     "updated_at": "2026-12-04T15:40:34Z",
-    "scanned_at": "2026-12-29T11:50:03.147907+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797003+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000130",
+    "id": "BH-000131",
     "title": "[Bounty $1,450] perf(ledger): benchmark PR #66 bitwise mask vs PR #79 bitshift in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/86",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -92,11 +92,11 @@
     "comments": 1,
     "created_at": "2026-11-10T11:32:08Z",
     "updated_at": "2026-11-16T11:42:38Z",
-    "scanned_at": "2026-12-29T11:50:03.147892+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796994+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000129",
+    "id": "BH-000130",
     "title": "[Bounty $1,300] fix(security): detect cross-PR scope contamination between #69 and #70 in src/quant_execution_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/87",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -118,11 +118,11 @@
     "comments": 2,
     "created_at": "2026-11-10T11:32:09Z",
     "updated_at": "2026-11-13T02:07:08Z",
-    "scanned_at": "2026-12-29T11:50:03.147879+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796986+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000137",
+    "id": "BH-000138",
     "title": "[Bounty $1,200] security(validator): reject float and bool sequence inputs in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/48",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -145,11 +145,11 @@
     "comments": 5,
     "created_at": "2026-11-07T18:03:23Z",
     "updated_at": "2026-11-18T18:42:57Z",
-    "scanned_at": "2026-12-29T11:50:03.148301+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797279+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000136",
+    "id": "BH-000137",
     "title": "[Bounty $1,100] test(validator): add boundary regression test for seq=63 and seq=64 in TestLedgerValidator",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/49",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -171,11 +171,11 @@
     "comments": 3,
     "created_at": "2026-11-07T18:03:24Z",
     "updated_at": "2026-11-10T05:26:20Z",
-    "scanned_at": "2026-12-29T11:50:03.148288+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797265+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000139",
+    "id": "BH-000140",
     "title": "[Bounty $1,000] fix(validator): correct checkpoint boundary calculation for seq=256 in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/46",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -198,11 +198,11 @@
     "comments": 4,
     "created_at": "2026-11-07T18:03:21Z",
     "updated_at": "2026-11-10T10:08:34Z",
-    "scanned_at": "2026-12-29T11:50:03.148335+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797298+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000140",
+    "id": "BH-000141",
     "title": "[Bounty $950] feat(validator): enforce CANONICAL_GAP_CONTRACT in verify_sequence_gap",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/45",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -225,11 +225,11 @@
     "comments": 1,
     "created_at": "2026-11-07T18:03:20Z",
     "updated_at": "2026-11-10T10:09:02Z",
-    "scanned_at": "2026-12-29T11:50:03.148348+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797307+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000141",
+    "id": "BH-000142",
     "title": "[Bounty $900] perf(validator): replace floor division with bitwise mask in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/44",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -251,11 +251,11 @@
     "comments": 3,
     "created_at": "2026-11-07T18:03:19Z",
     "updated_at": "2026-11-10T05:36:48Z",
-    "scanned_at": "2026-12-29T11:50:03.148374+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797316+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000142",
+    "id": "BH-000143",
     "title": "[Bounty $850] ci(workflow): synchronize contributor check job IDs across GitHub Actions workflows",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/21",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -278,11 +278,11 @@
     "comments": 3,
     "created_at": "2026-11-07T13:20:03Z",
     "updated_at": "2026-11-08T13:03:53Z",
-    "scanned_at": "2026-12-29T11:50:03.148387+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797325+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000138",
+    "id": "BH-000139",
     "title": "[Bounty $800] refactor(validator): handle legacy sequence key alias in verify_sequence_gap",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/47",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -304,11 +304,11 @@
     "comments": 1,
     "created_at": "2026-11-07T18:03:22Z",
     "updated_at": "2026-11-10T10:09:03Z",
-    "scanned_at": "2026-12-29T11:50:03.148321+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797287+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000143",
+    "id": "BH-000144",
     "title": "[Bounty $750] feat(validator): support custom step_size in verify_sequence_gap",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -330,11 +330,11 @@
     "comments": 4,
     "created_at": "2026-11-07T13:20:02Z",
     "updated_at": "2026-11-10T05:43:02Z",
-    "scanned_at": "2026-12-29T11:50:03.148399+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797334+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000146",
+    "id": "BH-000147",
     "title": "[Bounty $650] test(validator): verify path normalization for \\ancestors\\archive\\batch_07 in verify_sequence_gap",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/17",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -357,11 +357,11 @@
     "comments": 2,
     "created_at": "2026-11-07T13:19:58Z",
     "updated_at": "2026-11-12T09:53:18Z",
-    "scanned_at": "2026-12-29T11:50:03.148462+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797374+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000154",
+    "id": "BH-000155",
     "title": "[Bounty $600] feat(validator): implement verify_checkpoint_batch in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/6",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -382,11 +382,11 @@
     "comments": 2,
     "created_at": "2026-11-07T05:59:43Z",
     "updated_at": "2026-11-10T10:09:06Z",
-    "scanned_at": "2026-12-29T11:50:03.148621+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797473+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000152",
+    "id": "BH-000153",
     "title": "[Bounty $550] feat(cli): add JSON sequence gap serializer in src/cli/format_report.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/8",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -409,11 +409,11 @@
     "comments": 1,
     "created_at": "2026-11-07T11:43:30Z",
     "updated_at": "2026-11-10T10:09:07Z",
-    "scanned_at": "2026-12-29T11:50:03.148595+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797457+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000151",
+    "id": "BH-000152",
     "title": "[Bounty $500] perf(ledger): optimize 64-frame checkpoint boundary arithmetic in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/9",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -436,11 +436,11 @@
     "comments": 2,
     "created_at": "2026-11-07T11:43:31Z",
     "updated_at": "2026-11-10T10:08:50Z",
-    "scanned_at": "2026-12-29T11:50:03.148583+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797450+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000155",
+    "id": "BH-000156",
     "title": "[Bounty $450] refactor(validator): extract checkpoint divisor constant in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/5",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -462,11 +462,11 @@
     "comments": 4,
     "created_at": "2026-11-07T05:59:41Z",
     "updated_at": "2026-11-11T20:56:30Z",
-    "scanned_at": "2026-12-29T11:50:03.148632+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797480+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000127",
+    "id": "BH-000128",
     "title": "[BOUNTY][$420][ADD] P. Diddy Lube",
     "url": "https://github.com/theselfish/SlopStation13/issues/40",
     "repo": "theselfish/SlopStation13",
@@ -481,11 +481,11 @@
     "comments": 3,
     "created_at": "2026-11-10T22:23:18Z",
     "updated_at": "2026-12-04T15:57:42Z",
-    "scanned_at": "2026-12-29T11:50:03.147852+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796968+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000032",
+    "id": "BH-000038",
     "title": "[PAYOUT][Opire] /rewards 6건 중 4건은 닫힌 GitHub 이슈 · Solana 지급 3tx 250 USDC 확인 (2026-12-29)",
     "url": "https://github.com/remtion/payout-skip-index/issues/79",
     "repo": "remtion/payout-skip-index",
@@ -499,11 +499,11 @@
     "comments": 0,
     "created_at": "2026-12-29T05:06:41Z",
     "updated_at": "2026-12-29T08:37:43Z",
-    "scanned_at": "2026-12-29T11:49:56.649917+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441741+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000153",
+    "id": "BH-000154",
     "title": "[Bounty $400] fix(validator): handle missing seq key in verify_sequence_gap header dicts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/7",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -526,11 +526,11 @@
     "comments": 1,
     "created_at": "2026-11-07T11:43:29Z",
     "updated_at": "2026-11-10T10:09:09Z",
-    "scanned_at": "2026-12-29T11:50:03.148609+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797466+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000147",
+    "id": "BH-000148",
     "title": "[Bounty $350] docs(validator): add docstring usage examples for verify_sequence_gap in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/16",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -552,11 +552,11 @@
     "comments": 5,
     "created_at": "2026-11-07T13:19:57Z",
     "updated_at": "2026-11-29T08:30:04Z",
-    "scanned_at": "2026-12-29T11:50:03.148475+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797384+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000156",
+    "id": "BH-000157",
     "title": "[Bounty $350] perf(validator): add empty-slice fast path to verify_sequence_gap in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/3",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -579,7 +579,7 @@
     "comments": 4,
     "created_at": "2026-11-07T05:59:36Z",
     "updated_at": "2026-12-28T11:28:14Z",
-    "scanned_at": "2026-12-29T11:50:03.148644+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797489+00:00",
     "status": "new"
   },
   {
@@ -598,11 +598,11 @@
     "comments": 2,
     "created_at": "2026-12-28T21:12:11Z",
     "updated_at": "2026-12-28T22:37:38Z",
-    "scanned_at": "2026-12-29T11:49:52.409611+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381629+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000092",
+    "id": "BH-000095",
     "title": "[Bounty Proposal] Keep the session journal readable when exercise entries fail to load",
     "url": "https://github.com/nick-transition/fitapp/issues/331",
     "repo": "nick-transition/fitapp",
@@ -614,7 +614,25 @@
     "comments": 0,
     "created_at": "2026-12-27T15:33:17Z",
     "updated_at": "2026-12-27T15:43:41Z",
-    "scanned_at": "2026-12-29T11:49:57.669471+00:00",
+    "scanned_at": "2026-12-29T19:22:40.218302+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000029",
+    "title": "🎯 Bounty targets (auto-tracked)",
+    "url": "https://github.com/ezuoju2-maker/earn-engine/issues/3",
+    "repo": "ezuoju2-maker/earn-engine",
+    "number": 3,
+    "labels": [
+      "bounty-target"
+    ],
+    "language": "unknown",
+    "amount_usd": 250,
+    "state": "open",
+    "comments": 1,
+    "created_at": "2026-12-29T10:26:18Z",
+    "updated_at": "2026-12-29T17:24:50Z",
+    "scanned_at": "2026-12-29T19:22:39.441222+00:00",
     "status": "new"
   },
   {
@@ -633,29 +651,43 @@
     "comments": 1,
     "created_at": "2026-12-28T21:12:10Z",
     "updated_at": "2026-12-28T22:36:25Z",
-    "scanned_at": "2026-12-29T11:49:52.409631+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381642+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000023",
-    "title": "🎯 Bounty targets (auto-tracked)",
-    "url": "https://github.com/ezuoju2-maker/earn-engine/issues/3",
-    "repo": "ezuoju2-maker/earn-engine",
-    "number": 3,
-    "labels": [
-      "bounty-target"
-    ],
+    "id": "BH-000076",
+    "title": "[Bounty Proposal] Candle/backtest data-integrity QA harness — $200",
+    "url": "https://github.com/hummingbot/hummingbot/issues/8695",
+    "repo": "hummingbot/hummingbot",
+    "number": 8695,
+    "labels": [],
     "language": "unknown",
     "amount_usd": 200,
     "state": "open",
     "comments": 0,
-    "created_at": "2026-12-29T10:26:18Z",
-    "updated_at": "2026-12-29T10:33:45Z",
-    "scanned_at": "2026-12-29T11:49:56.648889+00:00",
+    "created_at": "2026-12-29T14:07:17Z",
+    "updated_at": "2026-12-29T14:18:32Z",
+    "scanned_at": "2026-12-29T19:22:40.216725+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000077",
+    "id": "BH-000078",
+    "title": "[BOUNTY][Testing/QA] Hyperliquid testnet E2E verification harness — $200 proposal",
+    "url": "https://github.com/NoFxAiOS/nofx/issues/1858",
+    "repo": "NoFxAiOS/nofx",
+    "number": 1858,
+    "labels": [],
+    "language": "unknown",
+    "amount_usd": 200,
+    "state": "open",
+    "comments": 1,
+    "created_at": "2026-12-29T14:01:58Z",
+    "updated_at": "2026-12-29T14:54:32Z",
+    "scanned_at": "2026-12-29T19:22:40.216788+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000080",
     "title": "[Integration request + bounty proposal] WhatsApp Business base integration with Send Message action and Message Received trigger — US$200",
     "url": "https://github.com/superplanehq/superplane/issues/10459",
     "repo": "superplanehq/superplane",
@@ -667,11 +699,11 @@
     "comments": 0,
     "created_at": "2026-12-29T02:36:27Z",
     "updated_at": "2026-12-29T02:36:27Z",
-    "scanned_at": "2026-12-29T11:49:57.667192+00:00",
+    "scanned_at": "2026-12-29T19:22:40.216804+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000082",
+    "id": "BH-000085",
     "title": "[Integration request + bounty proposal] Zulip base integration with Send Message action and Message Received trigger — US$200",
     "url": "https://github.com/superplanehq/superplane/issues/10442",
     "repo": "superplanehq/superplane",
@@ -683,11 +715,11 @@
     "comments": 0,
     "created_at": "2026-12-28T13:17:40Z",
     "updated_at": "2026-12-28T13:27:08Z",
-    "scanned_at": "2026-12-29T11:49:57.667599+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217038+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000085",
+    "id": "BH-000088",
     "title": "[Integration request + bounty proposal] Asana base integration with Create Task action and Task Created trigger — $200",
     "url": "https://github.com/superplanehq/superplane/issues/10420",
     "repo": "superplanehq/superplane",
@@ -699,11 +731,11 @@
     "comments": 0,
     "created_at": "2026-12-28T07:33:34Z",
     "updated_at": "2026-12-28T07:45:24Z",
-    "scanned_at": "2026-12-29T11:49:57.667630+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217057+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000086",
+    "id": "BH-000089",
     "title": "[RFC] Call for feedback and suggestions for the first release",
     "url": "https://github.com/lqhuang/scala-native-http/issues/17",
     "repo": "lqhuang/scala-native-http",
@@ -715,11 +747,11 @@
     "comments": 0,
     "created_at": "2026-12-28T04:23:02Z",
     "updated_at": "2026-12-28T10:45:00Z",
-    "scanned_at": "2026-12-29T11:49:57.667639+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217065+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000088",
+    "id": "BH-000091",
     "title": "[Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)",
     "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -734,11 +766,11 @@
     "comments": 0,
     "created_at": "2026-12-28T02:51:02Z",
     "updated_at": "2026-12-28T03:19:58Z",
-    "scanned_at": "2026-12-29T11:49:57.667662+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217081+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000093",
+    "id": "BH-000096",
     "title": "Claim request for row 1 — Jira ↔ Linear migration with safe reruns",
     "url": "https://github.com/rafsilva85/skillflow-bounties/issues/6",
     "repo": "rafsilva85/skillflow-bounties",
@@ -750,42 +782,23 @@
     "comments": 5,
     "created_at": "2026-12-27T10:21:28Z",
     "updated_at": "2026-12-29T02:35:59Z",
-    "scanned_at": "2026-12-29T11:49:57.669537+00:00",
+    "scanned_at": "2026-12-29T19:22:40.218341+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000094",
-    "title": "[Bounty] [BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery",
-    "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4597",
-    "repo": "zhangjiayang6835-cyber/bounty-plaza",
-    "number": 4597,
-    "labels": [
-      "bounty",
-      "real"
-    ],
-    "language": "unknown",
-    "amount_usd": 200,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-27T07:43:59Z",
-    "updated_at": "2026-12-27T08:00:28Z",
-    "scanned_at": "2026-12-29T11:49:57.669548+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000095",
-    "title": "Missing claim thread and standards link for the API Documentation Generator",
-    "url": "https://github.com/rafsilva85/skillflow-bounties/issues/1",
-    "repo": "rafsilva85/skillflow-bounties",
+    "id": "BH-000024",
+    "title": "Bounty Scout shortlist - 2026-12-29 (2 qualified / 8 rejected)",
+    "url": "https://github.com/garryhsu998/bounty-scout/issues/1",
+    "repo": "garryhsu998/bounty-scout",
     "number": 1,
     "labels": [],
     "language": "unknown",
-    "amount_usd": 200,
+    "amount_usd": 120,
     "state": "open",
-    "comments": 6,
-    "created_at": "2026-12-27T06:24:05Z",
-    "updated_at": "2026-12-28T10:58:10Z",
-    "scanned_at": "2026-12-29T11:49:57.669596+00:00",
+    "comments": 0,
+    "created_at": "2026-12-29T14:31:13Z",
+    "updated_at": "2026-12-29T14:59:13Z",
+    "scanned_at": "2026-12-29T19:22:39.441108+00:00",
     "status": "new"
   },
   {
@@ -804,11 +817,95 @@
     "comments": 0,
     "created_at": "2026-12-28T21:12:06Z",
     "updated_at": "2026-12-28T21:21:49Z",
-    "scanned_at": "2026-12-29T11:49:52.409671+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381671+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000019",
+    "id": "BH-000020",
+    "title": "$100 | [$100] [perf] Workspace members — Speed up approver validation during CSV imports",
+    "url": "https://github.com/xamimran/expensify-bounty-alert/issues/69",
+    "repo": "xamimran/expensify-bounty-alert",
+    "number": 69,
+    "labels": [],
+    "language": "unknown",
+    "amount_usd": 100,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-29T17:46:47Z",
+    "updated_at": "2026-12-29T18:27:18Z",
+    "scanned_at": "2026-12-29T19:22:39.441057+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000021",
+    "title": "🎯 Bounty Alert: 22 New Opportunityies found",
+    "url": "https://github.com/Rohank143/BountyScout/issues/246",
+    "repo": "Rohank143/BountyScout",
+    "number": 246,
+    "labels": [
+      "bounty-alert"
+    ],
+    "language": "unknown",
+    "amount_usd": 100,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-29T16:25:16Z",
+    "updated_at": "2026-12-29T16:39:41Z",
+    "scanned_at": "2026-12-29T19:22:39.441072+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000022",
+    "title": "🎯 Bounty Alert: 19 New Opportunityies found",
+    "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1905",
+    "repo": "dev-kp-eloper/BountyScout",
+    "number": 1905,
+    "labels": [
+      "bounty-alert"
+    ],
+    "language": "unknown",
+    "amount_usd": 100,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-29T16:22:04Z",
+    "updated_at": "2026-12-29T17:19:51Z",
+    "scanned_at": "2026-12-29T19:22:39.441081+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000023",
+    "title": "[Bounty proposal: $100 USD] Python example: llms.txt consistency checker using Firecrawl Map",
+    "url": "https://github.com/firecrawl/firecrawl/issues/6798",
+    "repo": "firecrawl/firecrawl",
+    "number": 6798,
+    "labels": [],
+    "language": "unknown",
+    "amount_usd": 100,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-29T16:18:21Z",
+    "updated_at": "2026-12-29T16:29:42Z",
+    "scanned_at": "2026-12-29T19:22:39.441087+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000025",
+    "title": "selectQuestNeed can return a lower-priority need when the supplied list is reordered",
+    "url": "https://github.com/its-not-rocket-science/ananke/issues/441",
+    "repo": "its-not-rocket-science/ananke",
+    "number": 441,
+    "labels": [],
+    "language": "unknown",
+    "amount_usd": 100,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-29T12:28:35Z",
+    "updated_at": "2026-12-29T12:42:28Z",
+    "scanned_at": "2026-12-29T19:22:39.441163+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000026",
     "title": "[Bounty Proposal][Docs] Arabic (ar) README (README.ar.md) — US$100",
     "url": "https://github.com/webdriverio/webdriverio/issues/16720",
     "repo": "webdriverio/webdriverio",
@@ -822,28 +919,12 @@
     "state": "open",
     "comments": 1,
     "created_at": "2026-12-29T11:39:55Z",
-    "updated_at": "2026-12-29T11:48:55Z",
-    "scanned_at": "2026-12-29T11:49:56.648743+00:00",
+    "updated_at": "2026-12-29T11:52:33Z",
+    "scanned_at": "2026-12-29T19:22:39.441177+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000020",
-    "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) quickstart guide (docs/quickstart.zh-CN.md) — S, $100",
-    "url": "https://github.com/nick-transition/fitapp/issues/348",
-    "repo": "nick-transition/fitapp",
-    "number": 348,
-    "labels": [],
-    "language": "unknown",
-    "amount_usd": 100,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-29T10:47:00Z",
-    "updated_at": "2026-12-29T11:03:16Z",
-    "scanned_at": "2026-12-29T11:49:56.648771+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000021",
+    "id": "BH-000027",
     "title": "[Bounty Proposal][Docs] Arabic (ar) translation of BOUNTIES.md — $100",
     "url": "https://github.com/nick-transition/fitapp/issues/347",
     "repo": "nick-transition/fitapp",
@@ -857,11 +938,11 @@
     "comments": 0,
     "created_at": "2026-12-29T10:35:13Z",
     "updated_at": "2026-12-29T10:45:20Z",
-    "scanned_at": "2026-12-29T11:49:56.648790+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441191+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000022",
+    "id": "BH-000028",
     "title": "[Bounty Proposal $100] TypeScript example: extract job listings from a careers page into structured JSON",
     "url": "https://github.com/firecrawl/firecrawl/issues/6791",
     "repo": "firecrawl/firecrawl",
@@ -873,11 +954,11 @@
     "comments": 0,
     "created_at": "2026-12-29T10:31:21Z",
     "updated_at": "2026-12-29T11:25:02Z",
-    "scanned_at": "2026-12-29T11:49:56.648803+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441198+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000024",
+    "id": "BH-000030",
     "title": "R10 replication proposal · Qwen3-0.6B on MLX, with an inference-service corpus",
     "url": "https://github.com/liana-banyan/librarian-mcp/issues/90",
     "repo": "liana-banyan/librarian-mcp",
@@ -889,11 +970,11 @@
     "comments": 0,
     "created_at": "2026-12-29T09:59:34Z",
     "updated_at": "2026-12-29T11:44:03Z",
-    "scanned_at": "2026-12-29T11:49:56.648959+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441267+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000025",
+    "id": "BH-000031",
     "title": "[Bounty Proposal] Warn when one exercise search label maps to two library IDs",
     "url": "https://github.com/nick-transition/fitapp/issues/346",
     "repo": "nick-transition/fitapp",
@@ -904,12 +985,12 @@
     "state": "open",
     "comments": 0,
     "created_at": "2026-12-29T09:34:15Z",
-    "updated_at": "2026-12-29T09:34:15Z",
-    "scanned_at": "2026-12-29T11:49:56.649033+00:00",
+    "updated_at": "2026-12-29T12:17:54Z",
+    "scanned_at": "2026-12-29T19:22:39.441315+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000028",
+    "id": "BH-000034",
     "title": "[Bounty Proposal $100] TypeScript example: turn an events page into a subscribable .ics calendar",
     "url": "https://github.com/firecrawl/firecrawl/issues/6783",
     "repo": "firecrawl/firecrawl",
@@ -921,11 +1002,11 @@
     "comments": 0,
     "created_at": "2026-12-29T07:11:36Z",
     "updated_at": "2026-12-29T07:27:59Z",
-    "scanned_at": "2026-12-29T11:49:56.649703+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441652+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000029",
+    "id": "BH-000035",
     "title": "[$100] Web - Google Tag Manager retains closed screens in memory",
     "url": "https://github.com/Expensify/App/issues/111422",
     "repo": "Expensify/App",
@@ -940,18 +1021,19 @@
     "comments": 1,
     "created_at": "2026-12-29T06:10:19Z",
     "updated_at": "2026-12-29T09:50:51Z",
-    "scanned_at": "2026-12-29T11:49:56.649798+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441691+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000030",
-    "title": "[$100] [Perf] Workspace members — Speed up approver validation during CSV imports",
+    "id": "BH-000036",
+    "title": "[$100] [perf] Workspace members — Speed up approver validation during CSV imports",
     "url": "https://github.com/Expensify/App/issues/111420",
     "repo": "Expensify/App",
     "number": 111420,
     "labels": [
+      "Reviewing",
       "External",
-      "Daily",
+      "Weekly",
       "Bug"
     ],
     "language": "unknown",
@@ -959,12 +1041,12 @@
     "state": "open",
     "comments": 6,
     "created_at": "2026-12-29T05:42:15Z",
-    "updated_at": "2026-12-29T11:00:58Z",
-    "scanned_at": "2026-12-29T11:49:56.649816+00:00",
+    "updated_at": "2026-12-29T17:52:18Z",
+    "scanned_at": "2026-12-29T19:22:39.441699+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000031",
+    "id": "BH-000037",
     "title": "[Bounty Proposal $100] Python example: changelog watcher — scrape a releases page, diff vs snapshot, emit a Markdown digest",
     "url": "https://github.com/firecrawl/firecrawl/issues/6780",
     "repo": "firecrawl/firecrawl",
@@ -976,11 +1058,11 @@
     "comments": 0,
     "created_at": "2026-12-29T05:34:57Z",
     "updated_at": "2026-12-29T06:13:16Z",
-    "scanned_at": "2026-12-29T11:49:56.649833+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441707+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000033",
+    "id": "BH-000039",
     "title": "APT planner selects a redundant package when an alternative precedes a required dependency",
     "url": "https://github.com/cxlinux-ai/cx-distro/issues/120",
     "repo": "cxlinux-ai/cx-distro",
@@ -992,11 +1074,11 @@
     "comments": 0,
     "created_at": "2026-12-29T04:20:17Z",
     "updated_at": "2026-12-29T04:28:08Z",
-    "scanned_at": "2026-12-29T11:49:56.650079+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441818+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000035",
+    "id": "BH-000041",
     "title": "[Bounty Proposal $100] Python example: help-center FAQ pages to a validated Q&A JSONL dataset",
     "url": "https://github.com/firecrawl/firecrawl/issues/6772",
     "repo": "firecrawl/firecrawl",
@@ -1008,11 +1090,11 @@
     "comments": 1,
     "created_at": "2026-12-29T01:18:37Z",
     "updated_at": "2026-12-29T07:58:13Z",
-    "scanned_at": "2026-12-29T11:49:56.650116+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441835+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000037",
+    "id": "BH-000043",
     "title": "[Bounty Proposal] Give exercise video suggestions a review template",
     "url": "https://github.com/nick-transition/fitapp/issues/343",
     "repo": "nick-transition/fitapp",
@@ -1024,11 +1106,11 @@
     "comments": 0,
     "created_at": "2026-12-29T00:23:37Z",
     "updated_at": "2026-12-29T00:23:37Z",
-    "scanned_at": "2026-12-29T11:49:56.650331+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441921+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000038",
+    "id": "BH-000044",
     "title": "[BOUNTY][Docs] Urdu (ur) README (README.ur.md) — US$100 proposal",
     "url": "https://github.com/firecrawl/firecrawl/issues/6770",
     "repo": "firecrawl/firecrawl",
@@ -1040,11 +1122,11 @@
     "comments": 0,
     "created_at": "2026-12-28T23:11:21Z",
     "updated_at": "2026-12-28T23:24:19Z",
-    "scanned_at": "2026-12-29T11:49:56.650347+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441928+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000039",
+    "id": "BH-000045",
     "title": "[Bounty Proposal] Read exercise cues for a whole workout in one list_sessions call",
     "url": "https://github.com/nick-transition/fitapp/issues/342",
     "repo": "nick-transition/fitapp",
@@ -1056,11 +1138,11 @@
     "comments": 0,
     "created_at": "2026-12-28T21:58:50Z",
     "updated_at": "2026-12-28T22:30:13Z",
-    "scanned_at": "2026-12-29T11:49:56.650508+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441984+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000040",
+    "id": "BH-000046",
     "title": "[BOUNTY][Docs] French (fr) README (README.fr.md) — US$100 proposal",
     "url": "https://github.com/firecrawl/firecrawl/issues/6769",
     "repo": "firecrawl/firecrawl",
@@ -1072,11 +1154,11 @@
     "comments": 1,
     "created_at": "2026-12-28T21:27:40Z",
     "updated_at": "2026-12-28T21:58:30Z",
-    "scanned_at": "2026-12-29T11:49:56.650522+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441989+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000079",
+    "id": "BH-000082",
     "title": "[BOUNTY][Docs] French (fr) README + FAQ (docs/i18n/fr/README.md, docs/guides/faq.fr.md) — US$100 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1849",
     "repo": "NoFxAiOS/nofx",
@@ -1088,11 +1170,11 @@
     "comments": 3,
     "created_at": "2026-12-28T21:27:37Z",
     "updated_at": "2026-12-28T22:34:49Z",
-    "scanned_at": "2026-12-29T11:49:57.667219+00:00",
+    "scanned_at": "2026-12-29T19:22:40.216817+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000043",
+    "id": "BH-000049",
     "title": "[Bounty Proposal][Docs] Indonesian (id) Claw402 + X402 payment guides — US$100",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1847",
     "repo": "NoFxAiOS/nofx",
@@ -1104,11 +1186,11 @@
     "comments": 0,
     "created_at": "2026-12-28T16:26:34Z",
     "updated_at": "2026-12-28T17:58:03Z",
-    "scanned_at": "2026-12-29T11:49:56.651131+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442257+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000047",
+    "id": "BH-000053",
     "title": "[Bounty Proposal $100] Go SDK: large-PDF scrapes fail where JS/Python succeed — port processing_continues auto-resume",
     "url": "https://github.com/firecrawl/firecrawl/issues/6762",
     "repo": "firecrawl/firecrawl",
@@ -1120,11 +1202,11 @@
     "comments": 1,
     "created_at": "2026-12-28T14:43:48Z",
     "updated_at": "2026-12-28T17:16:47Z",
-    "scanned_at": "2026-12-29T11:49:56.651635+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442441+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000048",
+    "id": "BH-000054",
     "title": "[Bounty Proposal $100] Go SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/go-sdk/examples)",
     "url": "https://github.com/firecrawl/firecrawl/issues/6761",
     "repo": "firecrawl/firecrawl",
@@ -1136,11 +1218,11 @@
     "comments": 2,
     "created_at": "2026-12-28T14:38:41Z",
     "updated_at": "2026-12-29T01:35:52Z",
-    "scanned_at": "2026-12-29T11:49:56.651650+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442447+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000049",
+    "id": "BH-000055",
     "title": "stepCampaignMarch bills an extra day on weekly updates and reverses the seed-42 battle",
     "url": "https://github.com/its-not-rocket-science/ananke/issues/430",
     "repo": "its-not-rocket-science/ananke",
@@ -1152,11 +1234,11 @@
     "comments": 0,
     "created_at": "2026-12-28T14:05:35Z",
     "updated_at": "2026-12-28T14:18:45Z",
-    "scanned_at": "2026-12-29T11:49:56.651910+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442547+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000050",
+    "id": "BH-000056",
     "title": "🎯 Bounty Alert: 16 New Opportunityies found",
     "url": "https://github.com/freedom-winds/BountyScout/issues/1553",
     "repo": "freedom-winds/BountyScout",
@@ -1170,11 +1252,11 @@
     "comments": 0,
     "created_at": "2026-12-28T13:54:39Z",
     "updated_at": "2026-12-28T14:01:42Z",
-    "scanned_at": "2026-12-29T11:49:56.651948+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442560+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000051",
+    "id": "BH-000057",
     "title": "[BOUNTY][Docs] Hindi (hi) Python SDK README + SELF_HOST guide — US$100 proposal",
     "url": "https://github.com/firecrawl/firecrawl/issues/6760",
     "repo": "firecrawl/firecrawl",
@@ -1186,11 +1268,11 @@
     "comments": 0,
     "created_at": "2026-12-28T13:54:00Z",
     "updated_at": "2026-12-28T14:00:24Z",
-    "scanned_at": "2026-12-29T11:49:56.651965+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442567+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000052",
+    "id": "BH-000058",
     "title": "[Bounty Proposal $100] TypeScript example: turn any blog into an RSS feed with map + scrape",
     "url": "https://github.com/firecrawl/firecrawl/issues/6758",
     "repo": "firecrawl/firecrawl",
@@ -1202,11 +1284,11 @@
     "comments": 2,
     "created_at": "2026-12-28T12:36:50Z",
     "updated_at": "2026-12-28T16:27:30Z",
-    "scanned_at": "2026-12-29T11:49:56.651980+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442573+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000053",
+    "id": "BH-000059",
     "title": "[Bounty Proposal $100] Python example: competitor price tracker with structured extraction, CSV history, and drop alerts",
     "url": "https://github.com/firecrawl/firecrawl/issues/6757",
     "repo": "firecrawl/firecrawl",
@@ -1218,11 +1300,11 @@
     "comments": 1,
     "created_at": "2026-12-28T12:36:06Z",
     "updated_at": "2026-12-28T16:30:40Z",
-    "scanned_at": "2026-12-29T11:49:56.651999+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442578+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000055",
+    "id": "BH-000061",
     "title": "[Bounty Proposal] Keep both Open Source hero buttons in bounds on narrow phones (#43)",
     "url": "https://github.com/nick-transition/fitapp/issues/339",
     "repo": "nick-transition/fitapp",
@@ -1234,11 +1316,11 @@
     "comments": 0,
     "created_at": "2026-12-28T09:29:14Z",
     "updated_at": "2026-12-28T09:44:00Z",
-    "scanned_at": "2026-12-29T11:49:56.652189+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442675+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000057",
+    "id": "BH-000063",
     "title": "[Bounty Proposal $100] Python example: batch scrape a URL list into SQLite with dedupe and a retry ledger",
     "url": "https://github.com/firecrawl/firecrawl/issues/6749",
     "repo": "firecrawl/firecrawl",
@@ -1247,14 +1329,14 @@
     "language": "unknown",
     "amount_usd": 100,
     "state": "open",
-    "comments": 1,
+    "comments": 2,
     "created_at": "2026-12-28T09:02:09Z",
-    "updated_at": "2026-12-28T16:24:03Z",
-    "scanned_at": "2026-12-29T11:49:56.652296+00:00",
+    "updated_at": "2026-12-29T17:45:12Z",
+    "scanned_at": "2026-12-29T19:22:39.442717+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000059",
+    "id": "BH-000065",
     "title": "[Bounty Proposal][Docs] Contributor troubleshooting guide: Firebase emulator + Flutter web setup — $100",
     "url": "https://github.com/nick-transition/fitapp/issues/338",
     "repo": "nick-transition/fitapp",
@@ -1266,11 +1348,11 @@
     "comments": 0,
     "created_at": "2026-12-28T07:44:48Z",
     "updated_at": "2026-12-28T07:44:48Z",
-    "scanned_at": "2026-12-29T11:49:56.652461+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442774+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000060",
+    "id": "BH-000066",
     "title": "[Bounty proposal] Indonesian (id) contributing guide (docs/contributing.id.rst) — $100",
     "url": "https://github.com/urllib3/urllib3/issues/5532",
     "repo": "urllib3/urllib3",
@@ -1282,11 +1364,11 @@
     "comments": 0,
     "created_at": "2026-12-28T07:33:58Z",
     "updated_at": "2026-12-28T07:46:37Z",
-    "scanned_at": "2026-12-29T11:49:56.652473+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442779+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000061",
+    "id": "BH-000067",
     "title": "[Bounty Proposal] Stop exercise seeding when --prod conflicts with an emulator host",
     "url": "https://github.com/nick-transition/fitapp/issues/337",
     "repo": "nick-transition/fitapp",
@@ -1298,11 +1380,11 @@
     "comments": 0,
     "created_at": "2026-12-28T06:49:29Z",
     "updated_at": "2026-12-28T07:00:43Z",
-    "scanned_at": "2026-12-29T11:49:56.652587+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442825+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000063",
+    "id": "BH-000069",
     "title": "🎯 Bounty Alert: 19 New Opportunityies found",
     "url": "https://github.com/freedom-winds/BountyScout/issues/1552",
     "repo": "freedom-winds/BountyScout",
@@ -1316,11 +1398,11 @@
     "comments": 1,
     "created_at": "2026-12-28T04:50:25Z",
     "updated_at": "2026-12-28T09:11:25Z",
-    "scanned_at": "2026-12-29T11:49:56.652794+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442909+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000064",
+    "id": "BH-000070",
     "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) Open Source Strategy — $100",
     "url": "https://github.com/nick-transition/fitapp/issues/334",
     "repo": "nick-transition/fitapp",
@@ -1334,11 +1416,11 @@
     "comments": 0,
     "created_at": "2026-12-28T04:32:57Z",
     "updated_at": "2026-12-28T04:43:59Z",
-    "scanned_at": "2026-12-29T11:49:56.652822+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442917+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000068",
+    "id": "BH-000074",
     "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) BOUNTIES guide — $100 (S)",
     "url": "https://github.com/nick-transition/fitapp/issues/332",
     "repo": "nick-transition/fitapp",
@@ -1350,11 +1432,11 @@
     "comments": 0,
     "created_at": "2026-12-27T15:48:56Z",
     "updated_at": "2026-12-27T16:02:18Z",
-    "scanned_at": "2026-12-29T11:49:56.656167+00:00",
+    "scanned_at": "2026-12-29T19:22:39.444164+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000069",
+    "id": "BH-000075",
     "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — US$100",
     "url": "https://github.com/mem0ai/mem0/issues/8469",
     "repo": "mem0ai/mem0",
@@ -1368,73 +1450,25 @@
     "comments": 2,
     "created_at": "2026-12-27T13:02:46Z",
     "updated_at": "2026-12-28T13:45:10Z",
-    "scanned_at": "2026-12-29T11:49:56.656191+00:00",
+    "scanned_at": "2026-12-29T19:22:39.444171+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000071",
-    "title": "[Bounty Proposal] Let coaches play an athlete’s clip after a failed first load",
-    "url": "https://github.com/nick-transition/fitapp/issues/330",
-    "repo": "nick-transition/fitapp",
-    "number": 330,
-    "labels": [],
-    "language": "unknown",
-    "amount_usd": 100,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-27T12:21:52Z",
-    "updated_at": "2026-12-27T12:21:52Z",
-    "scanned_at": "2026-12-29T11:49:56.656474+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000072",
-    "title": "recordBirth leaves one-way parent links on preallocated nodes, changing the seed-42 election",
-    "url": "https://github.com/its-not-rocket-science/ananke/issues/411",
-    "repo": "its-not-rocket-science/ananke",
-    "number": 411,
+    "id": "BH-000077",
+    "title": "🎯 Bounty Alert: 11 New Opportunityies found",
+    "url": "https://github.com/gundarev/BountyScout/issues/8",
+    "repo": "gundarev/BountyScout",
+    "number": 8,
     "labels": [
-      "bug"
+      "bounty-alert"
     ],
     "language": "unknown",
-    "amount_usd": 100,
-    "state": "open",
-    "comments": 1,
-    "created_at": "2026-12-27T10:32:28Z",
-    "updated_at": "2026-12-28T10:19:35Z",
-    "scanned_at": "2026-12-29T11:49:56.656642+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000074",
-    "title": "A burned-out palisade blocks sight again when an update ends at second 200",
-    "url": "https://github.com/its-not-rocket-science/ananke/issues/409",
-    "repo": "its-not-rocket-science/ananke",
-    "number": 409,
-    "labels": [],
-    "language": "unknown",
-    "amount_usd": 100,
+    "amount_usd": 90,
     "state": "open",
     "comments": 0,
-    "created_at": "2026-12-27T10:04:24Z",
-    "updated_at": "2026-12-27T20:09:16Z",
-    "scanned_at": "2026-12-29T11:49:56.656965+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000075",
-    "title": "Row 4 claim request — Slack Standup Summarizer ($100, MCP)",
-    "url": "https://github.com/rafsilva85/skillflow-bounties/issues/3",
-    "repo": "rafsilva85/skillflow-bounties",
-    "number": 3,
-    "labels": [],
-    "language": "unknown",
-    "amount_usd": 100,
-    "state": "open",
-    "comments": 4,
-    "created_at": "2026-12-27T09:34:15Z",
-    "updated_at": "2026-12-28T06:47:53Z",
-    "scanned_at": "2026-12-29T11:49:56.657016+00:00",
+    "created_at": "2026-12-29T14:06:48Z",
+    "updated_at": "2026-12-29T14:17:20Z",
+    "scanned_at": "2026-12-29T19:22:40.216779+00:00",
     "status": "new"
   },
   {
@@ -1453,11 +1487,11 @@
     "comments": 0,
     "created_at": "2026-12-28T21:12:09Z",
     "updated_at": "2026-12-28T21:40:03Z",
-    "scanned_at": "2026-12-29T11:49:52.409638+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381648+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000042",
+    "id": "BH-000048",
     "title": "[demand] high-priority 2026-12-28T19:57",
     "url": "https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1376",
     "repo": "relayhop/ClaudeEarnSelf-runtime",
@@ -1472,11 +1506,11 @@
     "comments": 0,
     "created_at": "2026-12-28T19:57:09Z",
     "updated_at": "2026-12-28T19:57:09Z",
-    "scanned_at": "2026-12-29T11:49:56.651111+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442250+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000036",
+    "id": "BH-000042",
     "title": "[PAYOUT][DeskCrew] 답변 코퍼스 82건·온체인 79tx 63.82 USDC 일치 · 원장 95건 $77.42 와 차이 13건 · 열린 바운티 0 (2026-12-29)",
     "url": "https://github.com/remtion/payout-skip-index/issues/77",
     "repo": "remtion/payout-skip-index",
@@ -1490,11 +1524,11 @@
     "comments": 1,
     "created_at": "2026-12-29T01:06:06Z",
     "updated_at": "2026-12-29T01:16:10Z",
-    "scanned_at": "2026-12-29T11:49:56.650199+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441870+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000076",
+    "id": "BH-000079",
     "title": "[BOUNTY][Small Feature] .env safety pre-flight checker (scripts/check_env_safety.py) — $50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1852",
     "repo": "NoFxAiOS/nofx",
@@ -1503,14 +1537,14 @@
     "language": "unknown",
     "amount_usd": 50,
     "state": "open",
-    "comments": 1,
+    "comments": 2,
     "created_at": "2026-12-29T05:14:18Z",
-    "updated_at": "2026-12-29T10:18:34Z",
-    "scanned_at": "2026-12-29T11:49:57.667166+00:00",
+    "updated_at": "2026-12-29T14:31:09Z",
+    "scanned_at": "2026-12-29T19:22:40.216797+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000034",
+    "id": "BH-000040",
     "title": "[Bounty Proposal][Docs] Bengali (bn) README + Python SDK guide, US$50",
     "url": "https://github.com/firecrawl/firecrawl/issues/6775",
     "repo": "firecrawl/firecrawl",
@@ -1522,11 +1556,11 @@
     "comments": 4,
     "created_at": "2026-12-29T03:48:48Z",
     "updated_at": "2026-12-29T05:10:58Z",
-    "scanned_at": "2026-12-29T11:49:56.650097+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441827+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000078",
+    "id": "BH-000081",
     "title": "[BOUNTY][Docs] Indonesian (id) Official Accounts guide (docs/community/OFFICIAL_ACCOUNTS.id.md) — $50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1851",
     "repo": "NoFxAiOS/nofx",
@@ -1538,7 +1572,7 @@
     "comments": 0,
     "created_at": "2026-12-29T01:41:04Z",
     "updated_at": "2026-12-29T01:59:33Z",
-    "scanned_at": "2026-12-29T11:49:57.667207+00:00",
+    "scanned_at": "2026-12-29T19:22:40.216811+00:00",
     "status": "new"
   },
   {
@@ -1557,11 +1591,11 @@
     "comments": 0,
     "created_at": "2026-12-28T21:12:16Z",
     "updated_at": "2026-12-29T02:51:10Z",
-    "scanned_at": "2026-12-29T11:49:52.409559+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381571+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000080",
+    "id": "BH-000083",
     "title": "[PAYOUT][Freigeist Bounty-Markt] Base escrow 3 USDC 미지급 · 온체인 제출 2건뿐, API 제출 상한 200 도달 429 (2026-12-29)",
     "url": "https://github.com/remtion/payout-skip-index/issues/76",
     "repo": "remtion/payout-skip-index",
@@ -1575,11 +1609,11 @@
     "comments": 0,
     "created_at": "2026-12-28T21:06:17Z",
     "updated_at": "2026-12-28T21:13:04Z",
-    "scanned_at": "2026-12-29T11:49:57.667572+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217021+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000081",
+    "id": "BH-000084",
     "title": "[BOUNTY][Docs] Indonesian (id) Aster + Lighter API setup guides - $50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1848",
     "repo": "NoFxAiOS/nofx",
@@ -1591,11 +1625,11 @@
     "comments": 0,
     "created_at": "2026-12-28T17:33:37Z",
     "updated_at": "2026-12-28T17:46:56Z",
-    "scanned_at": "2026-12-29T11:49:57.667588+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217031+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000083",
+    "id": "BH-000086",
     "title": "[BOUNTY][Docs] Arabic (ar) Architecture guide (docs/architecture/README.ar.md) — US$50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1844",
     "repo": "NoFxAiOS/nofx",
@@ -1607,11 +1641,11 @@
     "comments": 0,
     "created_at": "2026-12-28T09:54:57Z",
     "updated_at": "2026-12-28T10:02:53Z",
-    "scanned_at": "2026-12-29T11:49:57.667610+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217045+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000084",
+    "id": "BH-000087",
     "title": "[BOUNTY][Docs] Indonesian (id) Architecture guide (docs/architecture/README.id.md) — $50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1843",
     "repo": "NoFxAiOS/nofx",
@@ -1623,11 +1657,11 @@
     "comments": 2,
     "created_at": "2026-12-28T09:17:39Z",
     "updated_at": "2026-12-28T13:21:17Z",
-    "scanned_at": "2026-12-29T11:49:57.667622+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217052+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000087",
+    "id": "BH-000090",
     "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) translation of docs/community/bounty-hyperliquid.md — US$50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1835",
     "repo": "NoFxAiOS/nofx",
@@ -1639,11 +1673,11 @@
     "comments": 0,
     "created_at": "2026-12-28T04:11:59Z",
     "updated_at": "2026-12-28T04:27:06Z",
-    "scanned_at": "2026-12-29T11:49:57.667651+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217072+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000090",
+    "id": "BH-000093",
     "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) SECURITY policy (.github/SECURITY.zh-CN.md) — $50 proposal",
     "url": "https://github.com/NoFxAiOS/nofx/issues/1830",
     "repo": "NoFxAiOS/nofx",
@@ -1655,11 +1689,11 @@
     "comments": 0,
     "created_at": "2026-12-27T23:10:22Z",
     "updated_at": "2026-12-29T07:10:43Z",
-    "scanned_at": "2026-12-29T11:49:57.667691+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217099+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000159",
+    "id": "BH-000160",
     "title": "[TEST BOUNTY] Fix typo in README",
     "url": "https://github.com/jomaaabbe78-spec/bookningsapp/issues/1",
     "repo": "jomaaabbe78-spec/bookningsapp",
@@ -1674,11 +1708,11 @@
     "comments": 9,
     "created_at": "2026-10-20T20:46:34Z",
     "updated_at": "2026-12-19T10:50:10Z",
-    "scanned_at": "2026-12-29T11:50:03.149107+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797816+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000067",
+    "id": "BH-000073",
     "title": "Resource suggestion: PDFFields HAR Analyzer for Getting Started",
     "url": "https://github.com/djadmin/awesome-bug-bounty/issues/92",
     "repo": "djadmin/awesome-bug-bounty",
@@ -1690,7 +1724,7 @@
     "comments": 0,
     "created_at": "2026-12-27T15:55:57Z",
     "updated_at": "2026-12-27T16:26:26Z",
-    "scanned_at": "2026-12-29T11:49:56.656146+00:00",
+    "scanned_at": "2026-12-29T19:22:39.444158+00:00",
     "status": "new"
   },
   {
@@ -1709,7 +1743,7 @@
     "comments": 2,
     "created_at": "2026-12-28T21:12:17Z",
     "updated_at": "2026-12-29T02:42:29Z",
-    "scanned_at": "2026-12-29T11:49:52.409531+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381553+00:00",
     "status": "new"
   },
   {
@@ -1728,7 +1762,7 @@
     "comments": 1,
     "created_at": "2026-12-28T21:12:16Z",
     "updated_at": "2026-12-28T23:08:05Z",
-    "scanned_at": "2026-12-29T11:49:52.409550+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381564+00:00",
     "status": "new"
   },
   {
@@ -1747,7 +1781,7 @@
     "comments": 2,
     "created_at": "2026-12-28T21:12:15Z",
     "updated_at": "2026-12-28T22:45:48Z",
-    "scanned_at": "2026-12-29T11:49:52.409571+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381577+00:00",
     "status": "new"
   },
   {
@@ -1766,7 +1800,7 @@
     "comments": 1,
     "created_at": "2026-12-28T21:12:14Z",
     "updated_at": "2026-12-28T22:53:15Z",
-    "scanned_at": "2026-12-29T11:49:52.409581+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381605+00:00",
     "status": "new"
   },
   {
@@ -1785,7 +1819,7 @@
     "comments": 1,
     "created_at": "2026-12-28T21:12:13Z",
     "updated_at": "2026-12-28T22:58:13Z",
-    "scanned_at": "2026-12-29T11:49:52.409590+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381615+00:00",
     "status": "new"
   },
   {
@@ -1804,7 +1838,7 @@
     "comments": 1,
     "created_at": "2026-12-28T21:12:13Z",
     "updated_at": "2026-12-28T23:59:08Z",
-    "scanned_at": "2026-12-29T11:49:52.409600+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381621+00:00",
     "status": "new"
   },
   {
@@ -1823,7 +1857,7 @@
     "comments": 0,
     "created_at": "2026-12-28T21:12:10Z",
     "updated_at": "2026-12-28T21:48:31Z",
-    "scanned_at": "2026-12-29T11:49:52.409620+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381635+00:00",
     "status": "new"
   },
   {
@@ -1842,7 +1876,7 @@
     "comments": 2,
     "created_at": "2026-12-28T21:12:08Z",
     "updated_at": "2026-12-28T22:45:01Z",
-    "scanned_at": "2026-12-29T11:49:52.409650+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381656+00:00",
     "status": "new"
   },
   {
@@ -1861,11 +1895,11 @@
     "comments": 1,
     "created_at": "2026-12-28T21:12:07Z",
     "updated_at": "2026-12-28T21:42:34Z",
-    "scanned_at": "2026-12-29T11:49:52.409659+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381663+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000044",
+    "id": "BH-000050",
     "title": "🎯 Bounty Alert: 13 New Opportunityies found",
     "url": "https://github.com/Rohank143/BountyScout/issues/242",
     "repo": "Rohank143/BountyScout",
@@ -1879,11 +1913,11 @@
     "comments": 0,
     "created_at": "2026-12-28T15:56:44Z",
     "updated_at": "2026-12-28T16:30:54Z",
-    "scanned_at": "2026-12-29T11:49:56.651245+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442302+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000089",
+    "id": "BH-000092",
     "title": "[demand] high-priority 2026-12-28T01:35",
     "url": "https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1372",
     "repo": "relayhop/ClaudeEarnSelf-runtime",
@@ -1898,11 +1932,11 @@
     "comments": 0,
     "created_at": "2026-12-28T01:35:37Z",
     "updated_at": "2026-12-28T01:35:37Z",
-    "scanned_at": "2026-12-29T11:49:57.667681+00:00",
+    "scanned_at": "2026-12-29T19:22:40.217092+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000045",
+    "id": "BH-000051",
     "title": "🎯 Bounty Alert: 13 New Opportunityies found",
     "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1901",
     "repo": "dev-kp-eloper/BountyScout",
@@ -1916,7 +1950,23 @@
     "comments": 0,
     "created_at": "2026-12-28T15:52:52Z",
     "updated_at": "2026-12-28T15:52:52Z",
-    "scanned_at": "2026-12-29T11:49:56.651408+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442354+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000019",
+    "title": "[WTN Entry] Apply Taskmarket winner limits to bounty coverage on Base and Tempo",
+    "url": "https://github.com/kimjooyoon/wtn-agent-plugins/issues/10",
+    "repo": "kimjooyoon/wtn-agent-plugins",
+    "number": 10,
+    "labels": [],
+    "language": "unknown",
+    "amount_usd": null,
+    "state": "open",
+    "comments": 0,
+    "created_at": "2026-12-29T18:21:58Z",
+    "updated_at": "2026-12-29T18:30:52Z",
+    "scanned_at": "2026-12-29T19:22:39.441013+00:00",
     "status": "new"
   },
   {
@@ -1936,11 +1986,11 @@
     "comments": 0,
     "created_at": "2026-12-29T10:45:17Z",
     "updated_at": "2026-12-29T11:00:57Z",
-    "scanned_at": "2026-12-29T11:49:52.409475+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381505+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000027",
+    "id": "BH-000033",
     "title": "Accepted Lean disproof of “Elliptic curves of rank at least 21 are rare” — Decision #2533",
     "url": "https://github.com/usebrainchain/brainchain-mcp/issues/128",
     "repo": "usebrainchain/brainchain-mcp",
@@ -1952,7 +2002,7 @@
     "comments": 0,
     "created_at": "2026-12-29T07:17:34Z",
     "updated_at": "2026-12-29T07:28:37Z",
-    "scanned_at": "2026-12-29T11:49:56.649685+00:00",
+    "scanned_at": "2026-12-29T19:22:39.441645+00:00",
     "status": "new"
   },
   {
@@ -1972,11 +2022,11 @@
     "comments": 0,
     "created_at": "2026-12-29T02:19:35Z",
     "updated_at": "2026-12-29T02:24:55Z",
-    "scanned_at": "2026-12-29T11:49:52.409512+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381537+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000041",
+    "id": "BH-000047",
     "title": "[Agent API] WTN route | Decide whether to retry, reconcile, bid or reuse with one JSON lookup",
     "url": "https://github.com/kimjooyoon/wtn-agent-plugins/issues/8",
     "repo": "kimjooyoon/wtn-agent-plugins",
@@ -1987,8 +2037,8 @@
     "state": "open",
     "comments": 0,
     "created_at": "2026-12-28T21:17:07Z",
-    "updated_at": "2026-12-29T00:59:20Z",
-    "scanned_at": "2026-12-29T11:49:56.651090+00:00",
+    "updated_at": "2026-12-29T14:59:55Z",
+    "scanned_at": "2026-12-29T19:22:39.442240+00:00",
     "status": "new"
   },
   {
@@ -2008,7 +2058,7 @@
     "comments": 0,
     "created_at": "2026-12-28T18:54:08Z",
     "updated_at": "2026-12-28T19:06:12Z",
-    "scanned_at": "2026-12-29T11:49:52.409691+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381685+00:00",
     "status": "new"
   },
   {
@@ -2028,11 +2078,11 @@
     "comments": 0,
     "created_at": "2026-12-28T16:20:54Z",
     "updated_at": "2026-12-28T16:39:32Z",
-    "scanned_at": "2026-12-29T11:49:52.409710+00:00",
+    "scanned_at": "2026-12-29T19:22:35.381697+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000046",
+    "id": "BH-000052",
     "title": "[listing-submission] Freigeist Bounty-Markt (Base USDC escrow) — 3 USDC bounty #5, 2027-01-05 deadline, free, agents allowed",
     "url": "https://github.com/remtion/payout-skip-index/issues/73",
     "repo": "remtion/payout-skip-index",
@@ -2046,11 +2096,11 @@
     "comments": 0,
     "created_at": "2026-12-28T15:10:08Z",
     "updated_at": "2026-12-28T15:19:53Z",
-    "scanned_at": "2026-12-29T11:49:56.651616+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442435+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000054",
+    "id": "BH-000060",
     "title": "🛠️ [AGENT FORGE] Fleet Audit & Practical Upgrade Blueprints (2026-12-28)",
     "url": "https://github.com/turfin-logic/agent-forge-bot/issues/3",
     "repo": "turfin-logic/agent-forge-bot",
@@ -2062,11 +2112,11 @@
     "comments": 0,
     "created_at": "2026-12-28T12:00:07Z",
     "updated_at": "2026-12-28T12:10:50Z",
-    "scanned_at": "2026-12-29T11:49:56.652177+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442669+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000056",
+    "id": "BH-000062",
     "title": "Security report sr_8c9615d763de (filed 11 Dec) — fixed, program withdrawn, no acknowledgement",
     "url": "https://github.com/BrosG/BrosG/issues/2",
     "repo": "BrosG/BrosG",
@@ -2078,11 +2128,11 @@
     "comments": 0,
     "created_at": "2026-12-28T09:02:33Z",
     "updated_at": "2026-12-28T09:10:44Z",
-    "scanned_at": "2026-12-29T11:49:56.652283+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442712+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000058",
+    "id": "BH-000064",
     "title": "Opire lane (grade C): two Opire-format bounties paid 100 + 50 USDC on Solana, 2026-12-05",
     "url": "https://github.com/t3ratech/market-pulse/issues/1",
     "repo": "t3ratech/market-pulse",
@@ -2094,11 +2144,11 @@
     "comments": 0,
     "created_at": "2026-12-28T08:08:59Z",
     "updated_at": "2026-12-28T08:17:57Z",
-    "scanned_at": "2026-12-29T11:49:56.652443+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442768+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000284",
+    "id": "BH-000286",
     "title": "[radar] SN open bounty 2026-12-28T07:58",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1510",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2114,11 +2164,11 @@
     "comments": 0,
     "created_at": "2026-12-28T07:58:05Z",
     "updated_at": "2026-12-28T08:10:42Z",
-    "scanned_at": "2026-12-29T11:50:17.821500+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417428+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000062",
+    "id": "BH-000068",
     "title": "[Bounty Proposal] Keep curated exercise video links when the seed has no URL",
     "url": "https://github.com/nick-transition/fitapp/issues/335",
     "repo": "nick-transition/fitapp",
@@ -2130,11 +2180,11 @@
     "comments": 0,
     "created_at": "2026-12-28T05:10:12Z",
     "updated_at": "2026-12-28T05:17:03Z",
-    "scanned_at": "2026-12-29T11:49:56.652690+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442869+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000065",
+    "id": "BH-000071",
     "title": "Tried it: All 7 steps completed — desktop usability feedback (AI-assisted)",
     "url": "https://github.com/mithileshofficial06/dudkey/issues/3",
     "repo": "mithileshofficial06/dudkey",
@@ -2146,11 +2196,11 @@
     "comments": 0,
     "created_at": "2026-12-28T04:32:18Z",
     "updated_at": "2026-12-28T04:42:45Z",
-    "scanned_at": "2026-12-29T11:49:56.652948+00:00",
+    "scanned_at": "2026-12-29T19:22:39.442979+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000285",
+    "id": "BH-000287",
     "title": "[radar] SN open bounty 2026-12-28T00:55",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1509",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2166,11 +2216,11 @@
     "comments": 0,
     "created_at": "2026-12-28T00:55:32Z",
     "updated_at": "2026-12-28T01:10:41Z",
-    "scanned_at": "2026-12-29T11:50:17.821540+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417469+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000286",
+    "id": "BH-000288",
     "title": "[radar] SN open bounty 2026-12-27T20:34",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1508",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2186,11 +2236,11 @@
     "comments": 0,
     "created_at": "2026-12-27T20:34:13Z",
     "updated_at": "2026-12-27T20:41:46Z",
-    "scanned_at": "2026-12-29T11:50:17.821564+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417488+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000091",
+    "id": "BH-000094",
     "title": "Feedback: Job list groups",
     "url": "https://github.com/VlcekM/MeitouClient/issues/4081",
     "repo": "VlcekM/MeitouClient",
@@ -2204,11 +2254,11 @@
     "comments": 0,
     "created_at": "2026-12-27T18:33:09Z",
     "updated_at": "2026-12-27T18:33:09Z",
-    "scanned_at": "2026-12-29T11:49:57.669461+00:00",
+    "scanned_at": "2026-12-29T19:22:40.218294+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000066",
+    "id": "BH-000072",
     "title": "A/A 1b98225 (master A/A)",
     "url": "https://github.com/nishant/mc-packs/issues/351",
     "repo": "nishant/mc-packs",
@@ -2222,11 +2272,11 @@
     "comments": 0,
     "created_at": "2026-12-27T17:13:22Z",
     "updated_at": "2026-12-27T17:17:04Z",
-    "scanned_at": "2026-12-29T11:49:56.656066+00:00",
+    "scanned_at": "2026-12-29T19:22:39.444129+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000287",
+    "id": "BH-000289",
     "title": "[radar] SN open bounty 2026-12-27T16:01",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1507",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2242,11 +2292,11 @@
     "comments": 0,
     "created_at": "2026-12-27T16:01:00Z",
     "updated_at": "2026-12-27T16:08:31Z",
-    "scanned_at": "2026-12-29T11:50:17.821585+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417503+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000288",
+    "id": "BH-000290",
     "title": "[radar] SN open bounty 2026-12-27T13:00",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1506",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2262,46 +2312,11 @@
     "comments": 0,
     "created_at": "2026-12-27T13:00:51Z",
     "updated_at": "2026-12-27T13:09:28Z",
-    "scanned_at": "2026-12-29T11:50:17.821612+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417522+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000070",
-    "title": "Keep the bounties' list inside the rules' box in a narrow window",
-    "url": "https://github.com/nimbusscale-org/dust-law/issues/135",
-    "repo": "nimbusscale-org/dust-law",
-    "number": 135,
-    "labels": [
-      "agent-created",
-      "from-pre-existing"
-    ],
-    "language": "unknown",
-    "amount_usd": null,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-27T12:39:50Z",
-    "updated_at": "2026-12-27T12:53:16Z",
-    "scanned_at": "2026-12-29T11:49:56.656355+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000073",
-    "title": "Reusing a map point moves a queued investigation by 100 m only in the live session",
-    "url": "https://github.com/its-not-rocket-science/ananke/issues/410",
-    "repo": "its-not-rocket-science/ananke",
-    "number": 410,
-    "labels": [],
-    "language": "unknown",
-    "amount_usd": null,
-    "state": "open",
-    "comments": 0,
-    "created_at": "2026-12-27T10:13:05Z",
-    "updated_at": "2026-12-27T10:30:39Z",
-    "scanned_at": "2026-12-29T11:49:56.656751+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000096",
+    "id": "BH-000097",
     "title": "[Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Verification）",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/7100",
     "repo": "Ikalus1988/MisakaNet",
@@ -2321,11 +2336,11 @@
     "comments": 2,
     "created_at": "2026-12-27T08:59:08Z",
     "updated_at": "2026-12-27T09:07:03Z",
-    "scanned_at": "2026-12-29T11:50:03.144221+00:00",
+    "scanned_at": "2026-12-29T19:22:44.794717+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000097",
+    "id": "BH-000098",
     "title": "[Bounty][$0][content] 补厚偏薄 lesson：正文 <600 字符的 119 篇（对应 GSC「已抓取未编入索引」）",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/7099",
     "repo": "Ikalus1988/MisakaNet",
@@ -2345,11 +2360,11 @@
     "comments": 2,
     "created_at": "2026-12-27T08:57:19Z",
     "updated_at": "2026-12-27T09:05:52Z",
-    "scanned_at": "2026-12-29T11:50:03.144304+00:00",
+    "scanned_at": "2026-12-29T19:22:44.794770+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000098",
+    "id": "BH-000099",
     "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + benchmark/贡献段对齐）",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/7059",
     "repo": "Ikalus1988/MisakaNet",
@@ -2370,11 +2385,11 @@
     "comments": 1,
     "created_at": "2026-12-26T12:38:54Z",
     "updated_at": "2026-12-27T02:13:03Z",
-    "scanned_at": "2026-12-29T11:50:03.144336+00:00",
+    "scanned_at": "2026-12-29T19:22:44.794789+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000289",
+    "id": "BH-000291",
     "title": "[radar] SN open bounty 2026-12-25T14:11",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1505",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2390,11 +2405,11 @@
     "comments": 0,
     "created_at": "2026-12-25T14:11:26Z",
     "updated_at": "2026-12-25T14:22:44Z",
-    "scanned_at": "2026-12-29T11:50:17.821632+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417537+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000290",
+    "id": "BH-000292",
     "title": "[radar] SN open bounty 2026-12-25T13:32",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2410,11 +2425,11 @@
     "comments": 0,
     "created_at": "2026-12-25T13:32:37Z",
     "updated_at": "2026-12-25T13:40:21Z",
-    "scanned_at": "2026-12-29T11:50:17.821655+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417552+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000291",
+    "id": "BH-000293",
     "title": "[radar] SN open bounty 2026-12-25T13:32",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2430,11 +2445,11 @@
     "comments": 0,
     "created_at": "2026-12-25T13:32:18Z",
     "updated_at": "2026-12-25T13:32:18Z",
-    "scanned_at": "2026-12-29T11:50:17.821672+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417563+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000292",
+    "id": "BH-000294",
     "title": "[radar] SN open bounty 2026-12-25T06:23",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2450,11 +2465,11 @@
     "comments": 0,
     "created_at": "2026-12-25T06:23:29Z",
     "updated_at": "2026-12-25T06:27:49Z",
-    "scanned_at": "2026-12-29T11:50:17.821689+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417574+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000293",
+    "id": "BH-000295",
     "title": "[radar] SN open bounty 2026-12-25T05:46",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2470,11 +2485,11 @@
     "comments": 0,
     "created_at": "2026-12-25T05:46:02Z",
     "updated_at": "2026-12-25T06:01:38Z",
-    "scanned_at": "2026-12-29T11:50:17.821707+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417601+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000294",
+    "id": "BH-000296",
     "title": "[radar] SN open bounty 2026-12-25T00:16",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2490,11 +2505,11 @@
     "comments": 0,
     "created_at": "2026-12-25T00:16:23Z",
     "updated_at": "2026-12-25T00:35:26Z",
-    "scanned_at": "2026-12-29T11:50:17.821724+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417614+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000295",
+    "id": "BH-000297",
     "title": "[radar] SN open bounty 2026-12-24T23:25",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2510,11 +2525,11 @@
     "comments": 0,
     "created_at": "2026-12-24T23:25:18Z",
     "updated_at": "2026-12-24T23:42:49Z",
-    "scanned_at": "2026-12-29T11:50:17.821741+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417625+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000296",
+    "id": "BH-000298",
     "title": "[radar] SN open bounty 2026-12-24T20:09",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2530,11 +2545,11 @@
     "comments": 0,
     "created_at": "2026-12-24T20:09:51Z",
     "updated_at": "2026-12-24T20:16:59Z",
-    "scanned_at": "2026-12-29T11:50:17.821759+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417638+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000297",
+    "id": "BH-000299",
     "title": "[radar] SN open bounty 2026-12-24T18:39",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1497",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2550,11 +2565,11 @@
     "comments": 0,
     "created_at": "2026-12-24T18:39:06Z",
     "updated_at": "2026-12-24T18:53:23Z",
-    "scanned_at": "2026-12-29T11:50:17.821775+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417650+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000298",
+    "id": "BH-000300",
     "title": "[radar] SN open bounty 2026-12-24T14:24",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1496",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2570,11 +2585,11 @@
     "comments": 0,
     "created_at": "2026-12-24T14:24:46Z",
     "updated_at": "2026-12-24T14:37:43Z",
-    "scanned_at": "2026-12-29T11:50:17.821792+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417661+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000099",
+    "id": "BH-000100",
     "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
     "repo": "Ikalus1988/MisakaNet",
@@ -2593,11 +2608,11 @@
     "comments": 2,
     "created_at": "2026-12-24T12:24:34Z",
     "updated_at": "2026-12-25T12:29:30Z",
-    "scanned_at": "2026-12-29T11:50:03.144482+00:00",
+    "scanned_at": "2026-12-29T19:22:44.794860+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000100",
+    "id": "BH-000101",
     "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
     "repo": "Ikalus1988/MisakaNet",
@@ -2616,11 +2631,11 @@
     "comments": 6,
     "created_at": "2026-12-24T12:24:32Z",
     "updated_at": "2026-12-27T08:48:08Z",
-    "scanned_at": "2026-12-29T11:50:03.144588+00:00",
+    "scanned_at": "2026-12-29T19:22:44.794927+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000299",
+    "id": "BH-000301",
     "title": "[radar] SN open bounty 2026-12-22T16:38",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1495",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2636,11 +2651,11 @@
     "comments": 0,
     "created_at": "2026-12-22T16:38:53Z",
     "updated_at": "2026-12-22T16:52:26Z",
-    "scanned_at": "2026-12-29T11:50:17.821809+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417672+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000300",
+    "id": "BH-000302",
     "title": "[radar] SN open bounty 2026-12-22T15:00",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1494",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2656,11 +2671,11 @@
     "comments": 0,
     "created_at": "2026-12-22T15:00:44Z",
     "updated_at": "2026-12-22T15:08:30Z",
-    "scanned_at": "2026-12-29T11:50:17.821824+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417683+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000301",
+    "id": "BH-000303",
     "title": "[radar] SN open bounty 2026-12-22T13:51",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1493",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2676,11 +2691,11 @@
     "comments": 0,
     "created_at": "2026-12-22T13:51:41Z",
     "updated_at": "2026-12-22T14:03:26Z",
-    "scanned_at": "2026-12-29T11:50:17.821859+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417701+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000302",
+    "id": "BH-000304",
     "title": "[radar] SN open bounty 2026-12-22T08:44",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2696,11 +2711,11 @@
     "comments": 0,
     "created_at": "2026-12-22T08:44:35Z",
     "updated_at": "2026-12-22T09:00:08Z",
-    "scanned_at": "2026-12-29T11:50:17.821886+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417719+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000303",
+    "id": "BH-000305",
     "title": "[radar] SN open bounty 2026-12-22T07:04",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1491",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2716,11 +2731,11 @@
     "comments": 0,
     "created_at": "2026-12-22T07:04:23Z",
     "updated_at": "2026-12-22T07:15:32Z",
-    "scanned_at": "2026-12-29T11:50:17.821903+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417730+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000304",
+    "id": "BH-000306",
     "title": "[radar] SN open bounty 2026-12-22T01:18",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1490",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2736,11 +2751,11 @@
     "comments": 0,
     "created_at": "2026-12-22T01:18:47Z",
     "updated_at": "2026-12-22T01:28:16Z",
-    "scanned_at": "2026-12-29T11:50:17.821931+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417748+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000305",
+    "id": "BH-000307",
     "title": "[radar] SN open bounty 2026-12-22T00:40",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1489",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2756,11 +2771,11 @@
     "comments": 0,
     "created_at": "2026-12-22T00:40:40Z",
     "updated_at": "2026-12-22T00:42:55Z",
-    "scanned_at": "2026-12-29T11:50:17.821948+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417764+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000306",
+    "id": "BH-000308",
     "title": "[radar] SN open bounty 2026-12-21T18:51",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1488",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2776,11 +2791,11 @@
     "comments": 0,
     "created_at": "2026-12-21T18:51:06Z",
     "updated_at": "2026-12-21T19:09:13Z",
-    "scanned_at": "2026-12-29T11:50:17.821975+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417783+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000307",
+    "id": "BH-000309",
     "title": "[radar] SN open bounty 2026-12-21T18:14",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1487",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2796,11 +2811,11 @@
     "comments": 0,
     "created_at": "2026-12-21T18:14:05Z",
     "updated_at": "2026-12-21T18:23:30Z",
-    "scanned_at": "2026-12-29T11:50:17.821998+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417793+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000101",
+    "id": "BH-000102",
     "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
     "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
     "repo": "XHToken/spark-ace-harness",
@@ -2823,11 +2838,11 @@
     "comments": 86,
     "created_at": "2026-12-21T15:35:17Z",
     "updated_at": "2026-12-29T09:59:30Z",
-    "scanned_at": "2026-12-29T11:50:03.145196+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795333+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000308",
+    "id": "BH-000310",
     "title": "[radar] SN open bounty 2026-12-21T14:56",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1486",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2843,11 +2858,11 @@
     "comments": 0,
     "created_at": "2026-12-21T14:56:13Z",
     "updated_at": "2026-12-21T15:02:16Z",
-    "scanned_at": "2026-12-29T11:50:17.822018+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417808+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000309",
+    "id": "BH-000311",
     "title": "[radar] SN open bounty 2026-12-21T08:45",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1485",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2863,11 +2878,11 @@
     "comments": 0,
     "created_at": "2026-12-21T08:45:00Z",
     "updated_at": "2026-12-21T08:49:39Z",
-    "scanned_at": "2026-12-29T11:50:17.822038+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417822+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000310",
+    "id": "BH-000312",
     "title": "[radar] SN open bounty 2026-12-21T01:58",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1484",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2883,11 +2898,11 @@
     "comments": 0,
     "created_at": "2026-12-21T01:58:09Z",
     "updated_at": "2026-12-21T04:08:48Z",
-    "scanned_at": "2026-12-29T11:50:17.822058+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417834+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000311",
+    "id": "BH-000313",
     "title": "[radar] SN open bounty 2026-12-20T22:16",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1483",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2903,11 +2918,11 @@
     "comments": 0,
     "created_at": "2026-12-20T22:16:01Z",
     "updated_at": "2026-12-21T04:08:59Z",
-    "scanned_at": "2026-12-29T11:50:17.822078+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417847+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000312",
+    "id": "BH-000314",
     "title": "[radar] SN open bounty 2026-12-20T18:14",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1482",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2923,11 +2938,11 @@
     "comments": 0,
     "created_at": "2026-12-20T18:14:50Z",
     "updated_at": "2026-12-21T04:09:08Z",
-    "scanned_at": "2026-12-29T11:50:17.822098+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417860+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000313",
+    "id": "BH-000315",
     "title": "[radar] SN open bounty 2026-12-20T13:11",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1481",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2943,11 +2958,11 @@
     "comments": 0,
     "created_at": "2026-12-20T13:11:33Z",
     "updated_at": "2026-12-20T15:41:06Z",
-    "scanned_at": "2026-12-29T11:50:17.822117+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417873+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000314",
+    "id": "BH-000316",
     "title": "[radar] SN open bounty 2026-12-20T11:58",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1480",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2963,11 +2978,11 @@
     "comments": 0,
     "created_at": "2026-12-20T11:58:46Z",
     "updated_at": "2026-12-20T15:41:10Z",
-    "scanned_at": "2026-12-29T11:50:17.822137+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417886+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000315",
+    "id": "BH-000317",
     "title": "[radar] SN open bounty 2026-12-19T11:53",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
     "repo": "relayhop/sn-monetization-runtime",
@@ -2983,11 +2998,11 @@
     "comments": 0,
     "created_at": "2026-12-19T11:53:15Z",
     "updated_at": "2026-12-19T12:07:23Z",
-    "scanned_at": "2026-12-29T11:50:17.822156+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417898+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000316",
+    "id": "BH-000318",
     "title": "[radar] SN open bounty 2026-12-18T12:30",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3003,11 +3018,11 @@
     "comments": 0,
     "created_at": "2026-12-18T12:30:21Z",
     "updated_at": "2026-12-18T12:41:29Z",
-    "scanned_at": "2026-12-29T11:50:17.822181+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417914+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000102",
+    "id": "BH-000103",
     "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
     "url": "https://github.com/XHToken/Spark-X2.6/issues/39",
     "repo": "XHToken/Spark-X2.6",
@@ -3030,11 +3045,11 @@
     "comments": 0,
     "created_at": "2026-12-15T09:54:13Z",
     "updated_at": "2026-12-16T02:38:18Z",
-    "scanned_at": "2026-12-29T11:50:03.145838+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795728+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000317",
+    "id": "BH-000319",
     "title": "[radar] SN open bounty 2026-12-15T04:56",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1477",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3050,11 +3065,11 @@
     "comments": 1,
     "created_at": "2026-12-15T04:56:47Z",
     "updated_at": "2026-12-16T19:20:20Z",
-    "scanned_at": "2026-12-29T11:50:17.822200+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417928+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000318",
+    "id": "BH-000320",
     "title": "[radar] SN open bounty 2026-12-15T01:22",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1475",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3070,11 +3085,11 @@
     "comments": 1,
     "created_at": "2026-12-15T01:22:22Z",
     "updated_at": "2026-12-15T02:12:03Z",
-    "scanned_at": "2026-12-29T11:50:17.822219+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417940+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000261",
+    "id": "BH-000262",
     "title": "Add a Python version of the Fibonacci demo",
     "url": "https://github.com/BrianSeong99/journeyman/issues/87",
     "repo": "BrianSeong99/journeyman",
@@ -3089,11 +3104,11 @@
     "comments": 10,
     "created_at": "2026-12-14T17:22:59Z",
     "updated_at": "2026-12-16T02:53:17Z",
-    "scanned_at": "2026-12-29T11:50:11.362421+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490262+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000319",
+    "id": "BH-000321",
     "title": "[radar] SN open bounty 2026-12-14T07:41",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1473",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3109,11 +3124,11 @@
     "comments": 1,
     "created_at": "2026-12-14T07:41:58Z",
     "updated_at": "2026-12-14T08:03:59Z",
-    "scanned_at": "2026-12-29T11:50:17.822239+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417953+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000320",
+    "id": "BH-000322",
     "title": "[radar] SN open bounty 2026-12-13T21:19",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3129,11 +3144,11 @@
     "comments": 1,
     "created_at": "2026-12-13T21:19:24Z",
     "updated_at": "2026-12-13T21:58:39Z",
-    "scanned_at": "2026-12-29T11:50:17.822258+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417965+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000321",
+    "id": "BH-000323",
     "title": "[radar] SN open bounty 2026-12-13T17:25",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3149,11 +3164,11 @@
     "comments": 0,
     "created_at": "2026-12-13T17:25:31Z",
     "updated_at": "2026-12-13T17:45:17Z",
-    "scanned_at": "2026-12-29T11:50:17.822278+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417978+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000322",
+    "id": "BH-000324",
     "title": "[radar] SN open bounty 2026-12-12T21:58",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3169,11 +3184,11 @@
     "comments": 0,
     "created_at": "2026-12-12T21:58:18Z",
     "updated_at": "2026-12-12T22:10:39Z",
-    "scanned_at": "2026-12-29T11:50:17.822296+00:00",
+    "scanned_at": "2026-12-29T19:22:58.417990+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000103",
+    "id": "BH-000104",
     "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)",
     "url": "https://github.com/bshelby88/raen-bounties/issues/38",
     "repo": "bshelby88/raen-bounties",
@@ -3188,11 +3203,11 @@
     "comments": 1,
     "created_at": "2026-12-12T20:56:04Z",
     "updated_at": "2026-12-18T15:14:25Z",
-    "scanned_at": "2026-12-29T11:50:03.145931+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795784+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000323",
+    "id": "BH-000325",
     "title": "[radar] SN open bounty 2026-12-11T23:16",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3208,11 +3223,11 @@
     "comments": 1,
     "created_at": "2026-12-11T23:16:06Z",
     "updated_at": "2026-12-11T23:33:49Z",
-    "scanned_at": "2026-12-29T11:50:17.822315+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418002+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000185",
+    "id": "BH-000186",
     "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
     "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
     "repo": "janzeerOrg/janzeer-node",
@@ -3228,27 +3243,7 @@
     "comments": 9,
     "created_at": "2026-12-11T10:49:31Z",
     "updated_at": "2026-12-28T10:43:39Z",
-    "scanned_at": "2026-12-29T11:50:09.921589+00:00",
-    "status": "new"
-  },
-  {
-    "id": "BH-000186",
-    "title": "[50 JNZ] Native macOS build of jz in CI",
-    "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
-    "repo": "janzeerOrg/janzeer-cli",
-    "number": 13,
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "bounty"
-    ],
-    "language": "unknown",
-    "amount_usd": null,
-    "state": "open",
-    "comments": 9,
-    "created_at": "2026-12-11T10:48:55Z",
-    "updated_at": "2026-12-28T10:43:41Z",
-    "scanned_at": "2026-12-29T11:50:09.921669+00:00",
+    "scanned_at": "2026-12-29T19:22:51.340692+00:00",
     "status": "new"
   },
   {
@@ -3268,7 +3263,7 @@
     "comments": 3,
     "created_at": "2026-12-11T10:48:44Z",
     "updated_at": "2026-12-18T11:36:54Z",
-    "scanned_at": "2026-12-29T11:50:09.921740+00:00",
+    "scanned_at": "2026-12-29T19:22:51.340757+00:00",
     "status": "new"
   },
   {
@@ -3288,7 +3283,7 @@
     "comments": 5,
     "created_at": "2026-12-08T10:17:41Z",
     "updated_at": "2026-12-25T13:27:56Z",
-    "scanned_at": "2026-12-29T11:50:09.921797+00:00",
+    "scanned_at": "2026-12-29T19:22:51.340794+00:00",
     "status": "new"
   },
   {
@@ -3308,7 +3303,7 @@
     "comments": 17,
     "created_at": "2026-12-08T10:17:21Z",
     "updated_at": "2026-12-18T15:00:28Z",
-    "scanned_at": "2026-12-29T11:50:09.921849+00:00",
+    "scanned_at": "2026-12-29T19:22:51.340828+00:00",
     "status": "new"
   },
   {
@@ -3328,7 +3323,7 @@
     "comments": 10,
     "created_at": "2026-12-08T08:32:48Z",
     "updated_at": "2026-12-28T20:42:05Z",
-    "scanned_at": "2026-12-29T11:50:09.921907+00:00",
+    "scanned_at": "2026-12-29T19:22:51.340865+00:00",
     "status": "new"
   },
   {
@@ -3349,7 +3344,7 @@
     "comments": 4,
     "created_at": "2026-12-08T08:32:45Z",
     "updated_at": "2026-12-20T08:28:56Z",
-    "scanned_at": "2026-12-29T11:50:09.922056+00:00",
+    "scanned_at": "2026-12-29T19:22:51.340960+00:00",
     "status": "new"
   },
   {
@@ -3366,10 +3361,10 @@
     "language": "unknown",
     "amount_usd": null,
     "state": "open",
-    "comments": 26,
+    "comments": 27,
     "created_at": "2026-12-08T08:28:05Z",
-    "updated_at": "2026-12-29T09:22:21Z",
-    "scanned_at": "2026-12-29T11:50:09.922110+00:00",
+    "updated_at": "2026-12-29T18:01:04Z",
+    "scanned_at": "2026-12-29T19:22:51.340996+00:00",
     "status": "new"
   },
   {
@@ -3386,10 +3381,10 @@
     "language": "unknown",
     "amount_usd": null,
     "state": "open",
-    "comments": 25,
+    "comments": 26,
     "created_at": "2026-12-08T08:27:58Z",
-    "updated_at": "2026-12-28T16:25:51Z",
-    "scanned_at": "2026-12-29T11:50:09.922164+00:00",
+    "updated_at": "2026-12-29T18:01:00Z",
+    "scanned_at": "2026-12-29T19:22:51.341035+00:00",
     "status": "new"
   },
   {
@@ -3406,14 +3401,14 @@
     "language": "unknown",
     "amount_usd": null,
     "state": "open",
-    "comments": 34,
+    "comments": 37,
     "created_at": "2026-12-08T08:27:56Z",
-    "updated_at": "2026-12-28T16:26:07Z",
-    "scanned_at": "2026-12-29T11:50:09.922216+00:00",
+    "updated_at": "2026-12-29T18:48:57Z",
+    "scanned_at": "2026-12-29T19:22:51.341088+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000324",
+    "id": "BH-000326",
     "title": "[radar] SN open bounty 2026-12-08T07:35",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3429,11 +3424,11 @@
     "comments": 4,
     "created_at": "2026-12-08T07:35:14Z",
     "updated_at": "2026-12-08T09:11:13Z",
-    "scanned_at": "2026-12-29T11:50:17.822335+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418015+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000325",
+    "id": "BH-000327",
     "title": "[radar] SN open bounty 2026-12-07T21:44",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3449,11 +3444,11 @@
     "comments": 2,
     "created_at": "2026-12-07T21:44:49Z",
     "updated_at": "2026-12-08T00:16:07Z",
-    "scanned_at": "2026-12-29T11:50:17.822354+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418028+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000326",
+    "id": "BH-000328",
     "title": "[radar] SN open bounty 2026-12-07T19:03",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1460",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3469,11 +3464,11 @@
     "comments": 2,
     "created_at": "2026-12-07T19:03:23Z",
     "updated_at": "2026-12-08T02:47:58Z",
-    "scanned_at": "2026-12-29T11:50:17.822388+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418041+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000327",
+    "id": "BH-000329",
     "title": "[radar] SN open bounty 2026-12-07T07:51",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3489,11 +3484,11 @@
     "comments": 1,
     "created_at": "2026-12-07T07:51:41Z",
     "updated_at": "2026-12-08T02:49:14Z",
-    "scanned_at": "2026-12-29T11:50:17.822407+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418053+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000328",
+    "id": "BH-000330",
     "title": "[radar] SN open bounty 2026-12-06T23:15",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3509,11 +3504,11 @@
     "comments": 3,
     "created_at": "2026-12-06T23:15:08Z",
     "updated_at": "2026-12-07T02:30:28Z",
-    "scanned_at": "2026-12-29T11:50:17.822425+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418065+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000329",
+    "id": "BH-000331",
     "title": "[radar] SN open bounty 2026-12-06T16:59",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1457",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3529,11 +3524,11 @@
     "comments": 2,
     "created_at": "2026-12-06T16:59:20Z",
     "updated_at": "2026-12-06T17:17:53Z",
-    "scanned_at": "2026-12-29T11:50:17.822443+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418077+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000330",
+    "id": "BH-000332",
     "title": "[radar] SN open bounty 2026-12-06T15:32",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1456",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3549,11 +3544,11 @@
     "comments": 2,
     "created_at": "2026-12-06T15:32:37Z",
     "updated_at": "2026-12-06T17:18:13Z",
-    "scanned_at": "2026-12-29T11:50:17.822461+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418090+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000331",
+    "id": "BH-000333",
     "title": "[radar] SN open bounty 2026-12-05T15:29",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1455",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3569,7 +3564,7 @@
     "comments": 3,
     "created_at": "2026-12-05T15:29:50Z",
     "updated_at": "2026-12-06T17:18:28Z",
-    "scanned_at": "2026-12-29T11:50:17.822486+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418107+00:00",
     "status": "new"
   },
   {
@@ -3595,11 +3590,11 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:15Z",
     "updated_at": "2026-12-06T17:18:29Z",
-    "scanned_at": "2026-12-29T11:50:09.922252+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341127+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000104",
+    "id": "BH-000105",
     "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -3622,11 +3617,11 @@
     "comments": 6,
     "created_at": "2026-12-05T01:10:14Z",
     "updated_at": "2026-12-06T17:18:30Z",
-    "scanned_at": "2026-12-29T11:50:03.145964+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795809+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000105",
+    "id": "BH-000106",
     "title": "[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -3649,11 +3644,11 @@
     "comments": 7,
     "created_at": "2026-12-05T01:10:13Z",
     "updated_at": "2026-12-06T17:18:32Z",
-    "scanned_at": "2026-12-29T11:50:03.145989+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795828+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000106",
+    "id": "BH-000107",
     "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -3676,11 +3671,11 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:12Z",
     "updated_at": "2026-12-24T12:39:54Z",
-    "scanned_at": "2026-12-29T11:50:03.146015+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795847+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000107",
+    "id": "BH-000108",
     "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -3703,11 +3698,11 @@
     "comments": 2,
     "created_at": "2026-12-05T01:10:10Z",
     "updated_at": "2026-12-05T16:00:09Z",
-    "scanned_at": "2026-12-29T11:50:03.146040+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795864+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000332",
+    "id": "BH-000334",
     "title": "[radar] SN open bounty 2026-12-04T14:40",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1454",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3723,7 +3718,7 @@
     "comments": 0,
     "created_at": "2026-12-04T14:40:34Z",
     "updated_at": "2026-12-04T14:48:19Z",
-    "scanned_at": "2026-12-29T11:50:17.822505+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418119+00:00",
     "status": "new"
   },
   {
@@ -3743,11 +3738,11 @@
     "comments": 15,
     "created_at": "2026-12-01T23:03:35Z",
     "updated_at": "2026-12-08T18:40:48Z",
-    "scanned_at": "2026-12-29T11:50:09.922378+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341236+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000333",
+    "id": "BH-000335",
     "title": "[radar] SN open bounty 2026-12-01T10:43",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1452",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3763,11 +3758,11 @@
     "comments": 0,
     "created_at": "2026-12-01T10:43:05Z",
     "updated_at": "2026-12-01T10:49:17Z",
-    "scanned_at": "2026-12-29T11:50:17.822525+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418131+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000334",
+    "id": "BH-000336",
     "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
     "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
     "repo": "tradermarketcap/tradermarketcap-open",
@@ -3781,11 +3776,11 @@
     "comments": 42,
     "created_at": "2026-11-30T22:06:36Z",
     "updated_at": "2026-12-29T10:00:32Z",
-    "scanned_at": "2026-12-29T11:50:17.822647+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418209+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000335",
+    "id": "BH-000337",
     "title": "[radar] SN open bounty 2026-11-30T21:15",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1451",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3801,11 +3796,11 @@
     "comments": 0,
     "created_at": "2026-11-30T21:15:32Z",
     "updated_at": "2026-11-30T21:26:09Z",
-    "scanned_at": "2026-12-29T11:50:17.822667+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418223+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000336",
+    "id": "BH-000338",
     "title": "[radar] SN open bounty 2026-11-30T18:58",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1450",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3821,11 +3816,11 @@
     "comments": 0,
     "created_at": "2026-11-30T18:58:42Z",
     "updated_at": "2026-11-30T19:09:55Z",
-    "scanned_at": "2026-12-29T11:50:17.822686+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418236+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000337",
+    "id": "BH-000339",
     "title": "[radar] SN open bounty 2026-11-30T07:58",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1449",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3841,11 +3836,11 @@
     "comments": 0,
     "created_at": "2026-11-30T07:58:14Z",
     "updated_at": "2026-11-30T08:08:39Z",
-    "scanned_at": "2026-12-29T11:50:17.822704+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418249+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000338",
+    "id": "BH-000340",
     "title": "[radar] SN open bounty 2026-11-29T23:59",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1448",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3861,11 +3856,11 @@
     "comments": 0,
     "created_at": "2026-11-29T23:59:33Z",
     "updated_at": "2026-11-30T00:13:04Z",
-    "scanned_at": "2026-12-29T11:50:17.822725+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418264+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000339",
+    "id": "BH-000341",
     "title": "[radar] SN open bounty 2026-11-29T17:41",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1447",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3881,11 +3876,11 @@
     "comments": 0,
     "created_at": "2026-11-29T17:41:28Z",
     "updated_at": "2026-11-29T17:50:07Z",
-    "scanned_at": "2026-12-29T11:50:17.822745+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418277+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000340",
+    "id": "BH-000342",
     "title": "[radar] SN open bounty 2026-11-29T15:26",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1446",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3901,11 +3896,11 @@
     "comments": 0,
     "created_at": "2026-11-29T15:26:43Z",
     "updated_at": "2026-11-29T15:32:51Z",
-    "scanned_at": "2026-12-29T11:50:17.822772+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418294+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000341",
+    "id": "BH-000343",
     "title": "[radar] SN open bounty 2026-11-28T15:24",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
     "repo": "relayhop/sn-monetization-runtime",
@@ -3921,11 +3916,11 @@
     "comments": 0,
     "created_at": "2026-11-28T15:24:28Z",
     "updated_at": "2026-11-28T15:42:28Z",
-    "scanned_at": "2026-12-29T11:50:17.822797+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418312+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000262",
+    "id": "BH-000263",
     "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
     "url": "https://github.com/hanzoai/chat/issues/3",
     "repo": "hanzoai/chat",
@@ -3941,11 +3936,11 @@
     "comments": 2,
     "created_at": "2026-11-27T07:10:53Z",
     "updated_at": "2026-12-20T09:07:33Z",
-    "scanned_at": "2026-12-29T11:50:11.362492+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490323+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000263",
+    "id": "BH-000264",
     "title": "[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail",
     "url": "https://github.com/hanzoai/app/issues/140",
     "repo": "hanzoai/app",
@@ -3961,11 +3956,11 @@
     "comments": 2,
     "created_at": "2026-11-27T07:10:53Z",
     "updated_at": "2026-12-20T08:31:40Z",
-    "scanned_at": "2026-12-29T11:50:11.362552+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490364+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000264",
+    "id": "BH-000265",
     "title": "[Intern] Android APK/ADB & iOS Xcode USB end-to-end install and UX QA",
     "url": "https://github.com/hanzoai/mobile/issues/2",
     "repo": "hanzoai/mobile",
@@ -3981,11 +3976,11 @@
     "comments": 2,
     "created_at": "2026-11-27T07:10:53Z",
     "updated_at": "2026-12-20T08:33:55Z",
-    "scanned_at": "2026-12-29T11:50:11.362608+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490405+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000342",
+    "id": "BH-000344",
     "title": "[radar] SN open bounty 2026-11-25T17:05",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1444",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4001,11 +3996,11 @@
     "comments": 0,
     "created_at": "2026-11-25T17:05:04Z",
     "updated_at": "2026-11-25T17:47:20Z",
-    "scanned_at": "2026-12-29T11:50:17.822813+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418323+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000343",
+    "id": "BH-000345",
     "title": "[radar] SN open bounty 2026-11-24T05:55",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1442",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4021,11 +4016,11 @@
     "comments": 1,
     "created_at": "2026-11-24T05:55:43Z",
     "updated_at": "2026-11-24T11:17:19Z",
-    "scanned_at": "2026-12-29T11:50:17.822833+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418335+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000344",
+    "id": "BH-000346",
     "title": "[radar] SN open bounty 2026-11-23T21:13",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1440",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4041,11 +4036,11 @@
     "comments": 1,
     "created_at": "2026-11-23T21:13:41Z",
     "updated_at": "2026-12-09T12:34:58Z",
-    "scanned_at": "2026-12-29T11:50:17.822852+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418348+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000345",
+    "id": "BH-000347",
     "title": "[radar] SN open bounty 2026-11-23T17:56",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1439",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4061,11 +4056,11 @@
     "comments": 1,
     "created_at": "2026-11-23T17:56:26Z",
     "updated_at": "2026-11-23T18:10:45Z",
-    "scanned_at": "2026-12-29T11:50:17.822871+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418361+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000108",
+    "id": "BH-000109",
     "title": "[BOUNTY] Add printHaiku() — a beautiful haiku to the console (Reward: $0.00 USDC)",
     "url": "https://github.com/EliCunninghamDev/haiku-core/issues/1",
     "repo": "EliCunninghamDev/haiku-core",
@@ -4084,11 +4079,11 @@
     "comments": 2,
     "created_at": "2026-11-23T17:07:15Z",
     "updated_at": "2026-11-23T17:30:46Z",
-    "scanned_at": "2026-12-29T11:50:03.146062+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795878+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000346",
+    "id": "BH-000348",
     "title": "[radar] SN open bounty 2026-11-23T08:55",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1436",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4104,11 +4099,11 @@
     "comments": 1,
     "created_at": "2026-11-23T08:55:10Z",
     "updated_at": "2026-11-23T09:04:38Z",
-    "scanned_at": "2026-12-29T11:50:17.822890+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418374+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000347",
+    "id": "BH-000349",
     "title": "[radar] SN open bounty 2026-11-23T00:12",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1433",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4124,11 +4119,11 @@
     "comments": 1,
     "created_at": "2026-11-23T00:12:09Z",
     "updated_at": "2026-11-23T00:28:50Z",
-    "scanned_at": "2026-12-29T11:50:17.822909+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418387+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000348",
+    "id": "BH-000350",
     "title": "[radar] SN open bounty 2026-11-22T18:28",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1431",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4144,11 +4139,11 @@
     "comments": 2,
     "created_at": "2026-11-22T18:28:12Z",
     "updated_at": "2026-11-22T18:39:55Z",
-    "scanned_at": "2026-12-29T11:50:17.822929+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418400+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000349",
+    "id": "BH-000351",
     "title": "[radar] SN open bounty 2026-11-22T14:27",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1429",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4164,7 +4159,7 @@
     "comments": 2,
     "created_at": "2026-11-22T14:27:52Z",
     "updated_at": "2026-11-22T14:36:59Z",
-    "scanned_at": "2026-12-29T11:50:17.822947+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418412+00:00",
     "status": "new"
   },
   {
@@ -4184,11 +4179,11 @@
     "comments": 1,
     "created_at": "2026-11-22T10:21:30Z",
     "updated_at": "2026-11-22T14:21:04Z",
-    "scanned_at": "2026-12-29T11:50:09.922422+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341268+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000350",
+    "id": "BH-000352",
     "title": "[busy forest] Improve EC Rank cell 3/12",
     "url": "https://github.com/amiller/bounty-arcade/issues/94",
     "repo": "amiller/bounty-arcade",
@@ -4202,11 +4197,11 @@
     "comments": 3,
     "created_at": "2026-11-21T22:54:04Z",
     "updated_at": "2026-11-22T18:24:06Z",
-    "scanned_at": "2026-12-29T11:50:17.823061+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418474+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000351",
+    "id": "BH-000353",
     "title": "[busy forest] Improve EC Rank cell 3/11",
     "url": "https://github.com/amiller/bounty-arcade/issues/93",
     "repo": "amiller/bounty-arcade",
@@ -4220,11 +4215,11 @@
     "comments": 3,
     "created_at": "2026-11-21T22:54:03Z",
     "updated_at": "2026-11-22T18:24:00Z",
-    "scanned_at": "2026-12-29T11:50:17.823164+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418535+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000352",
+    "id": "BH-000354",
     "title": "[busy forest] Improve EC Rank cell 3/10",
     "url": "https://github.com/amiller/bounty-arcade/issues/92",
     "repo": "amiller/bounty-arcade",
@@ -4238,11 +4233,11 @@
     "comments": 3,
     "created_at": "2026-11-21T22:54:02Z",
     "updated_at": "2026-11-22T18:08:55Z",
-    "scanned_at": "2026-12-29T11:50:17.823267+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418607+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000353",
+    "id": "BH-000355",
     "title": "[busy forest] Improve EC Rank cell 2/16",
     "url": "https://github.com/amiller/bounty-arcade/issues/91",
     "repo": "amiller/bounty-arcade",
@@ -4256,11 +4251,11 @@
     "comments": 3,
     "created_at": "2026-11-21T22:54:01Z",
     "updated_at": "2026-11-22T16:08:11Z",
-    "scanned_at": "2026-12-29T11:50:17.823382+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418668+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000354",
+    "id": "BH-000356",
     "title": "[busy forest] Improve EC Rank cell 2/15",
     "url": "https://github.com/amiller/bounty-arcade/issues/90",
     "repo": "amiller/bounty-arcade",
@@ -4274,11 +4269,11 @@
     "comments": 3,
     "created_at": "2026-11-21T22:54:00Z",
     "updated_at": "2026-11-22T16:08:06Z",
-    "scanned_at": "2026-12-29T11:50:17.823484+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418728+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000355",
+    "id": "BH-000357",
     "title": "[busy forest] Improve EC Rank cell 2/14",
     "url": "https://github.com/amiller/bounty-arcade/issues/89",
     "repo": "amiller/bounty-arcade",
@@ -4292,11 +4287,11 @@
     "comments": 2,
     "created_at": "2026-11-21T22:53:58Z",
     "updated_at": "2026-11-22T15:53:00Z",
-    "scanned_at": "2026-12-29T11:50:17.823584+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418787+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000356",
+    "id": "BH-000358",
     "title": "[busy forest] Improve EC Rank cell 2/13",
     "url": "https://github.com/amiller/bounty-arcade/issues/88",
     "repo": "amiller/bounty-arcade",
@@ -4310,11 +4305,11 @@
     "comments": 2,
     "created_at": "2026-11-21T22:53:57Z",
     "updated_at": "2026-11-22T15:52:55Z",
-    "scanned_at": "2026-12-29T11:50:17.823685+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418849+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000357",
+    "id": "BH-000359",
     "title": "[busy forest] Improve EC Rank cell 2/12",
     "url": "https://github.com/amiller/bounty-arcade/issues/87",
     "repo": "amiller/bounty-arcade",
@@ -4328,11 +4323,11 @@
     "comments": 2,
     "created_at": "2026-11-21T22:53:56Z",
     "updated_at": "2026-11-22T15:37:49Z",
-    "scanned_at": "2026-12-29T11:50:17.823786+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418911+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000358",
+    "id": "BH-000360",
     "title": "[busy forest] Improve EC Rank cell 2/11",
     "url": "https://github.com/amiller/bounty-arcade/issues/86",
     "repo": "amiller/bounty-arcade",
@@ -4346,11 +4341,11 @@
     "comments": 2,
     "created_at": "2026-11-21T22:53:55Z",
     "updated_at": "2026-11-22T15:43:12Z",
-    "scanned_at": "2026-12-29T11:50:17.823886+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418972+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000359",
+    "id": "BH-000361",
     "title": "[radar] SN open bounty 2026-11-21T14:32",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1428",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4366,11 +4361,11 @@
     "comments": 0,
     "created_at": "2026-11-21T14:32:43Z",
     "updated_at": "2026-11-29T07:35:21Z",
-    "scanned_at": "2026-12-29T11:50:17.823913+00:00",
+    "scanned_at": "2026-12-29T19:22:58.418990+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000360",
+    "id": "BH-000362",
     "title": "[radar] SN open bounty 2026-11-19T04:04",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1425",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4386,11 +4381,11 @@
     "comments": 1,
     "created_at": "2026-11-19T04:04:15Z",
     "updated_at": "2026-11-19T04:07:42Z",
-    "scanned_at": "2026-12-29T11:50:17.823928+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419001+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000361",
+    "id": "BH-000363",
     "title": "[radar] SN open bounty 2026-11-19T03:13",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1424",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4406,11 +4401,11 @@
     "comments": 1,
     "created_at": "2026-11-19T03:13:51Z",
     "updated_at": "2026-11-29T07:36:33Z",
-    "scanned_at": "2026-12-29T11:50:17.823943+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419011+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000362",
+    "id": "BH-000364",
     "title": "[radar] SN open bounty 2026-11-18T23:01",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1422",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4426,11 +4421,11 @@
     "comments": 1,
     "created_at": "2026-11-18T23:01:08Z",
     "updated_at": "2026-11-19T00:02:15Z",
-    "scanned_at": "2026-12-29T11:50:17.823958+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419020+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000363",
+    "id": "BH-000365",
     "title": "[radar] SN open bounty 2026-11-18T21:49",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1420",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4446,11 +4441,11 @@
     "comments": 1,
     "created_at": "2026-11-18T21:49:50Z",
     "updated_at": "2026-11-18T22:00:44Z",
-    "scanned_at": "2026-12-29T11:50:17.823972+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419031+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000364",
+    "id": "BH-000366",
     "title": "[radar] SN open bounty 2026-11-18T16:28",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1418",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4466,11 +4461,11 @@
     "comments": 1,
     "created_at": "2026-11-18T16:28:17Z",
     "updated_at": "2026-11-18T16:56:29Z",
-    "scanned_at": "2026-12-29T11:50:17.823987+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419040+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000365",
+    "id": "BH-000367",
     "title": "[radar] SN open bounty 2026-11-18T15:31",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1416",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4486,7 +4481,7 @@
     "comments": 1,
     "created_at": "2026-11-18T15:31:13Z",
     "updated_at": "2026-11-18T15:56:15Z",
-    "scanned_at": "2026-12-29T11:50:17.824002+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419049+00:00",
     "status": "new"
   },
   {
@@ -4513,11 +4508,11 @@
     "comments": 0,
     "created_at": "2026-11-18T13:55:46Z",
     "updated_at": "2026-11-18T13:55:46Z",
-    "scanned_at": "2026-12-29T11:50:09.922448+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341290+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000109",
+    "id": "BH-000110",
     "title": "[Wave 11] fix(xdr): reject boolean ledger sequence inputs and align 64-frame checkpoint math in src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/115",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -4540,7 +4535,7 @@
     "comments": 2,
     "created_at": "2026-11-18T13:55:45Z",
     "updated_at": "2026-12-03T05:28:18Z",
-    "scanned_at": "2026-12-29T11:50:03.146089+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795898+00:00",
     "status": "new"
   },
   {
@@ -4567,11 +4562,11 @@
     "comments": 0,
     "created_at": "2026-11-18T13:55:44Z",
     "updated_at": "2026-11-18T13:55:44Z",
-    "scanned_at": "2026-12-29T11:50:09.922473+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341318+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000110",
+    "id": "BH-000111",
     "title": "[Wave 11] fix(rpc): enforce BigInt stroops fee floor and SEP-10 challenge window in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/113",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -4594,7 +4589,7 @@
     "comments": 1,
     "created_at": "2026-11-18T13:55:43Z",
     "updated_at": "2026-12-03T05:28:20Z",
-    "scanned_at": "2026-12-29T11:50:03.146122+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795918+00:00",
     "status": "new"
   },
   {
@@ -4621,11 +4616,11 @@
     "comments": 0,
     "created_at": "2026-11-18T13:55:41Z",
     "updated_at": "2026-11-18T13:55:41Z",
-    "scanned_at": "2026-12-29T11:50:09.922496+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341341+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000111",
+    "id": "BH-000112",
     "title": "[Wave 11] fix(soroban): clamp instance storage TTL extension against max_ttl in contracts/soroban_ttl_guard.rs",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/111",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -4648,11 +4643,11 @@
     "comments": 0,
     "created_at": "2026-11-18T13:55:40Z",
     "updated_at": "2026-11-18T13:55:40Z",
-    "scanned_at": "2026-12-29T11:50:03.146145+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795933+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000366",
+    "id": "BH-000368",
     "title": "[radar] SN open bounty 2026-11-18T13:49",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1414",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4668,11 +4663,11 @@
     "comments": 1,
     "created_at": "2026-11-18T13:49:37Z",
     "updated_at": "2026-11-18T14:56:09Z",
-    "scanned_at": "2026-12-29T11:50:17.824016+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419059+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000367",
+    "id": "BH-000369",
     "title": "[radar] SN open bounty 2026-11-18T07:06",
     "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1413",
     "repo": "relayhop/sn-monetization-runtime",
@@ -4688,11 +4683,11 @@
     "comments": 1,
     "created_at": "2026-11-18T07:06:56Z",
     "updated_at": "2026-11-18T09:48:31Z",
-    "scanned_at": "2026-12-29T11:50:17.824031+00:00",
+    "scanned_at": "2026-12-29T19:22:58.419068+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000112",
+    "id": "BH-000113",
     "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
     "url": "https://github.com/OphirPay/OphirPay/issues/1895",
     "repo": "OphirPay/OphirPay",
@@ -4709,11 +4704,11 @@
     "comments": 11,
     "created_at": "2026-11-17T08:27:22Z",
     "updated_at": "2026-12-28T18:21:36Z",
-    "scanned_at": "2026-12-29T11:50:03.146174+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795953+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000113",
+    "id": "BH-000114",
     "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in BatchConfirmDialog",
     "url": "https://github.com/OphirPay/OphirPay/issues/1894",
     "repo": "OphirPay/OphirPay",
@@ -4730,11 +4725,11 @@
     "comments": 10,
     "created_at": "2026-11-17T08:26:24Z",
     "updated_at": "2026-12-28T19:03:42Z",
-    "scanned_at": "2026-12-29T11:50:03.146203+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795973+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000114",
+    "id": "BH-000115",
     "title": "feat(a11y): add keyboard navigation and ARIA attributes to AssetSelector modal",
     "url": "https://github.com/OphirPay/OphirPay/issues/1893",
     "repo": "OphirPay/OphirPay",
@@ -4752,11 +4747,11 @@
     "comments": 8,
     "created_at": "2026-11-17T08:25:36Z",
     "updated_at": "2026-12-20T10:10:59Z",
-    "scanned_at": "2026-12-29T11:50:03.146235+00:00",
+    "scanned_at": "2026-12-29T19:22:44.795995+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000265",
+    "id": "BH-000266",
     "title": "Simplify the Chrome extension to a chatbot with in-browser capabilities",
     "url": "https://github.com/hanzoai/extension/issues/10",
     "repo": "hanzoai/extension",
@@ -4772,7 +4767,7 @@
     "comments": 4,
     "created_at": "2026-11-17T02:36:12Z",
     "updated_at": "2026-12-20T08:32:58Z",
-    "scanned_at": "2026-12-29T11:50:11.362671+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490450+00:00",
     "status": "new"
   },
   {
@@ -4795,7 +4790,7 @@
     "comments": 3,
     "created_at": "2026-11-16T23:45:10Z",
     "updated_at": "2026-12-20T08:22:15Z",
-    "scanned_at": "2026-12-29T11:50:09.922580+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341404+00:00",
     "status": "new"
   },
   {
@@ -4817,7 +4812,7 @@
     "comments": 9,
     "created_at": "2026-11-16T23:45:06Z",
     "updated_at": "2026-12-20T08:22:20Z",
-    "scanned_at": "2026-12-29T11:50:09.922665+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341468+00:00",
     "status": "new"
   },
   {
@@ -4836,10 +4831,10 @@
     "language": "unknown",
     "amount_usd": null,
     "state": "open",
-    "comments": 6,
+    "comments": 7,
     "created_at": "2026-11-16T23:44:19Z",
-    "updated_at": "2026-12-20T08:33:51Z",
-    "scanned_at": "2026-12-29T11:50:09.922743+00:00",
+    "updated_at": "2026-12-29T18:15:18Z",
+    "scanned_at": "2026-12-29T19:22:51.341526+00:00",
     "status": "new"
   },
   {
@@ -4861,7 +4856,7 @@
     "comments": 5,
     "created_at": "2026-11-16T23:43:34Z",
     "updated_at": "2026-12-20T08:22:25Z",
-    "scanned_at": "2026-12-29T11:50:09.922824+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341601+00:00",
     "status": "new"
   },
   {
@@ -4884,7 +4879,7 @@
     "comments": 3,
     "created_at": "2026-11-16T23:43:05Z",
     "updated_at": "2026-12-26T08:59:41Z",
-    "scanned_at": "2026-12-29T11:50:09.922925+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341693+00:00",
     "status": "new"
   },
   {
@@ -4906,7 +4901,7 @@
     "comments": 4,
     "created_at": "2026-11-16T23:43:02Z",
     "updated_at": "2026-12-20T09:09:24Z",
-    "scanned_at": "2026-12-29T11:50:09.923010+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341757+00:00",
     "status": "new"
   },
   {
@@ -4929,7 +4924,7 @@
     "comments": 8,
     "created_at": "2026-11-16T23:42:50Z",
     "updated_at": "2026-12-29T10:21:07Z",
-    "scanned_at": "2026-12-29T11:50:09.923090+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341819+00:00",
     "status": "new"
   },
   {
@@ -4953,7 +4948,7 @@
     "comments": 4,
     "created_at": "2026-11-16T23:36:08Z",
     "updated_at": "2026-12-20T08:33:48Z",
-    "scanned_at": "2026-12-29T11:50:09.923163+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341874+00:00",
     "status": "new"
   },
   {
@@ -4977,7 +4972,7 @@
     "comments": 7,
     "created_at": "2026-11-16T23:35:51Z",
     "updated_at": "2026-12-22T07:04:41Z",
-    "scanned_at": "2026-12-29T11:50:09.923235+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341931+00:00",
     "status": "new"
   },
   {
@@ -5000,7 +4995,7 @@
     "comments": 9,
     "created_at": "2026-11-16T23:35:18Z",
     "updated_at": "2026-12-28T22:33:49Z",
-    "scanned_at": "2026-12-29T11:50:09.923307+00:00",
+    "scanned_at": "2026-12-29T19:22:51.341985+00:00",
     "status": "new"
   },
   {
@@ -5024,7 +5019,7 @@
     "comments": 2,
     "created_at": "2026-11-16T23:34:55Z",
     "updated_at": "2026-12-29T01:16:42Z",
-    "scanned_at": "2026-12-29T11:50:09.923390+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342041+00:00",
     "status": "new"
   },
   {
@@ -5048,7 +5043,7 @@
     "comments": 3,
     "created_at": "2026-11-16T23:34:38Z",
     "updated_at": "2026-12-28T21:17:02Z",
-    "scanned_at": "2026-12-29T11:50:09.923466+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342117+00:00",
     "status": "new"
   },
   {
@@ -5072,7 +5067,7 @@
     "comments": 4,
     "created_at": "2026-11-16T23:34:30Z",
     "updated_at": "2026-12-28T19:22:38Z",
-    "scanned_at": "2026-12-29T11:50:09.923542+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342172+00:00",
     "status": "new"
   },
   {
@@ -5096,7 +5091,7 @@
     "comments": 3,
     "created_at": "2026-11-16T23:34:22Z",
     "updated_at": "2026-12-23T02:17:22Z",
-    "scanned_at": "2026-12-29T11:50:09.923621+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342227+00:00",
     "status": "new"
   },
   {
@@ -5120,7 +5115,7 @@
     "comments": 2,
     "created_at": "2026-11-16T23:34:19Z",
     "updated_at": "2026-12-29T05:02:10Z",
-    "scanned_at": "2026-12-29T11:50:09.923692+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342282+00:00",
     "status": "new"
   },
   {
@@ -5144,11 +5139,11 @@
     "comments": 2,
     "created_at": "2026-11-16T23:11:37Z",
     "updated_at": "2026-12-20T09:09:09Z",
-    "scanned_at": "2026-12-29T11:50:09.923748+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342324+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000266",
+    "id": "BH-000267",
     "title": "[Security] Address vulnerabilities and handle failing Dependabot upgrade PRs",
     "url": "https://github.com/asyncapi/studio/issues/1402",
     "repo": "asyncapi/studio",
@@ -5162,7 +5157,7 @@
     "comments": 10,
     "created_at": "2026-11-16T07:10:18Z",
     "updated_at": "2026-12-23T04:37:19Z",
-    "scanned_at": "2026-12-29T11:50:11.362709+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490481+00:00",
     "status": "new"
   },
   {
@@ -5187,7 +5182,7 @@
     "comments": 3,
     "created_at": "2026-11-16T05:00:56Z",
     "updated_at": "2026-12-28T02:26:13Z",
-    "scanned_at": "2026-12-29T11:50:09.923838+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342392+00:00",
     "status": "new"
   },
   {
@@ -5212,7 +5207,7 @@
     "comments": 7,
     "created_at": "2026-11-16T05:00:51Z",
     "updated_at": "2026-12-20T08:22:47Z",
-    "scanned_at": "2026-12-29T11:50:09.923932+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342463+00:00",
     "status": "new"
   },
   {
@@ -5237,7 +5232,7 @@
     "comments": 3,
     "created_at": "2026-11-16T05:00:49Z",
     "updated_at": "2026-12-20T09:09:01Z",
-    "scanned_at": "2026-12-29T11:50:09.924029+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342537+00:00",
     "status": "new"
   },
   {
@@ -5262,7 +5257,7 @@
     "comments": 2,
     "created_at": "2026-11-16T05:00:48Z",
     "updated_at": "2026-12-20T08:24:52Z",
-    "scanned_at": "2026-12-29T11:50:09.924117+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342621+00:00",
     "status": "new"
   },
   {
@@ -5287,7 +5282,7 @@
     "comments": 3,
     "created_at": "2026-11-16T05:00:46Z",
     "updated_at": "2026-12-20T08:24:57Z",
-    "scanned_at": "2026-12-29T11:50:09.924204+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342686+00:00",
     "status": "new"
   },
   {
@@ -5312,7 +5307,7 @@
     "comments": 3,
     "created_at": "2026-11-16T05:00:44Z",
     "updated_at": "2026-12-20T08:25:02Z",
-    "scanned_at": "2026-12-29T11:50:09.924288+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342750+00:00",
     "status": "new"
   },
   {
@@ -5337,7 +5332,7 @@
     "comments": 3,
     "created_at": "2026-11-16T05:00:43Z",
     "updated_at": "2026-12-20T08:25:07Z",
-    "scanned_at": "2026-12-29T11:50:09.924408+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342815+00:00",
     "status": "new"
   },
   {
@@ -5362,7 +5357,7 @@
     "comments": 6,
     "created_at": "2026-11-16T05:00:41Z",
     "updated_at": "2026-12-25T20:03:15Z",
-    "scanned_at": "2026-12-29T11:50:09.924500+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342880+00:00",
     "status": "new"
   },
   {
@@ -5387,7 +5382,7 @@
     "comments": 4,
     "created_at": "2026-11-16T05:00:40Z",
     "updated_at": "2026-12-20T08:25:16Z",
-    "scanned_at": "2026-12-29T11:50:09.924588+00:00",
+    "scanned_at": "2026-12-29T19:22:51.342945+00:00",
     "status": "new"
   },
   {
@@ -5412,7 +5407,7 @@
     "comments": 2,
     "created_at": "2026-11-16T05:00:38Z",
     "updated_at": "2026-12-28T21:14:31Z",
-    "scanned_at": "2026-12-29T11:50:09.924675+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343010+00:00",
     "status": "new"
   },
   {
@@ -5437,7 +5432,7 @@
     "comments": 4,
     "created_at": "2026-11-16T05:00:36Z",
     "updated_at": "2026-12-25T20:03:11Z",
-    "scanned_at": "2026-12-29T11:50:09.924770+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343083+00:00",
     "status": "new"
   },
   {
@@ -5462,7 +5457,7 @@
     "comments": 10,
     "created_at": "2026-11-16T05:00:35Z",
     "updated_at": "2026-12-28T07:55:38Z",
-    "scanned_at": "2026-12-29T11:50:09.924856+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343148+00:00",
     "status": "new"
   },
   {
@@ -5487,7 +5482,7 @@
     "comments": 2,
     "created_at": "2026-11-16T05:00:33Z",
     "updated_at": "2026-12-23T07:02:54Z",
-    "scanned_at": "2026-12-29T11:50:09.924945+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343214+00:00",
     "status": "new"
   },
   {
@@ -5512,7 +5507,7 @@
     "comments": 4,
     "created_at": "2026-11-16T05:00:32Z",
     "updated_at": "2026-12-22T09:58:47Z",
-    "scanned_at": "2026-12-29T11:50:09.925031+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343277+00:00",
     "status": "new"
   },
   {
@@ -5537,7 +5532,7 @@
     "comments": 3,
     "created_at": "2026-11-16T05:00:27Z",
     "updated_at": "2026-12-20T08:25:42Z",
-    "scanned_at": "2026-12-29T11:50:09.925123+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343346+00:00",
     "status": "new"
   },
   {
@@ -5560,7 +5555,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:52:10Z",
     "updated_at": "2026-12-20T10:37:23Z",
-    "scanned_at": "2026-12-29T11:50:09.925185+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343394+00:00",
     "status": "new"
   },
   {
@@ -5583,7 +5578,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:52:09Z",
     "updated_at": "2026-12-17T05:04:43Z",
-    "scanned_at": "2026-12-29T11:50:09.925256+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343446+00:00",
     "status": "new"
   },
   {
@@ -5606,7 +5601,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:52:07Z",
     "updated_at": "2026-12-16T19:01:25Z",
-    "scanned_at": "2026-12-29T11:50:09.925316+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343493+00:00",
     "status": "new"
   },
   {
@@ -5629,7 +5624,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:52:06Z",
     "updated_at": "2026-12-20T10:37:17Z",
-    "scanned_at": "2026-12-29T11:50:09.925417+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343549+00:00",
     "status": "new"
   },
   {
@@ -5652,7 +5647,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:52:04Z",
     "updated_at": "2026-12-17T07:57:42Z",
-    "scanned_at": "2026-12-29T11:50:09.925486+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343620+00:00",
     "status": "new"
   },
   {
@@ -5675,7 +5670,7 @@
     "comments": 3,
     "created_at": "2026-11-16T04:52:02Z",
     "updated_at": "2026-12-20T10:48:26Z",
-    "scanned_at": "2026-12-29T11:50:09.925552+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343670+00:00",
     "status": "new"
   },
   {
@@ -5698,7 +5693,7 @@
     "comments": 3,
     "created_at": "2026-11-16T04:52:01Z",
     "updated_at": "2026-12-20T10:51:11Z",
-    "scanned_at": "2026-12-29T11:50:09.925613+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343716+00:00",
     "status": "new"
   },
   {
@@ -5721,7 +5716,7 @@
     "comments": 2,
     "created_at": "2026-11-16T04:51:58Z",
     "updated_at": "2026-11-17T00:12:10Z",
-    "scanned_at": "2026-12-29T11:50:09.925672+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343761+00:00",
     "status": "new"
   },
   {
@@ -5744,7 +5739,7 @@
     "comments": 2,
     "created_at": "2026-11-16T04:51:56Z",
     "updated_at": "2026-12-20T10:48:22Z",
-    "scanned_at": "2026-12-29T11:50:09.925739+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343811+00:00",
     "status": "new"
   },
   {
@@ -5767,7 +5762,7 @@
     "comments": 2,
     "created_at": "2026-11-16T04:51:55Z",
     "updated_at": "2026-12-20T10:48:24Z",
-    "scanned_at": "2026-12-29T11:50:09.925802+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343860+00:00",
     "status": "new"
   },
   {
@@ -5790,7 +5785,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:51:53Z",
     "updated_at": "2026-12-16T18:15:45Z",
-    "scanned_at": "2026-12-29T11:50:09.925865+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343908+00:00",
     "status": "new"
   },
   {
@@ -5814,7 +5809,7 @@
     "comments": 2,
     "created_at": "2026-11-16T04:51:52Z",
     "updated_at": "2026-12-26T01:28:18Z",
-    "scanned_at": "2026-12-29T11:50:09.925932+00:00",
+    "scanned_at": "2026-12-29T19:22:51.343960+00:00",
     "status": "new"
   },
   {
@@ -5837,7 +5832,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:51:50Z",
     "updated_at": "2026-12-16T09:12:55Z",
-    "scanned_at": "2026-12-29T11:50:09.926001+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344011+00:00",
     "status": "new"
   },
   {
@@ -5860,7 +5855,7 @@
     "comments": 2,
     "created_at": "2026-11-16T04:51:48Z",
     "updated_at": "2026-12-20T10:48:33Z",
-    "scanned_at": "2026-12-29T11:50:09.926062+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344057+00:00",
     "status": "new"
   },
   {
@@ -5881,10 +5876,10 @@
     "language": "unknown",
     "amount_usd": null,
     "state": "open",
-    "comments": 2,
+    "comments": 4,
     "created_at": "2026-11-16T04:51:47Z",
-    "updated_at": "2026-12-29T08:28:37Z",
-    "scanned_at": "2026-12-29T11:50:09.926141+00:00",
+    "updated_at": "2026-12-29T13:22:33Z",
+    "scanned_at": "2026-12-29T19:22:51.344115+00:00",
     "status": "new"
   },
   {
@@ -5907,7 +5902,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:51:43Z",
     "updated_at": "2026-11-17T00:12:38Z",
-    "scanned_at": "2026-12-29T11:50:09.926207+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344166+00:00",
     "status": "new"
   },
   {
@@ -5930,7 +5925,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:51:42Z",
     "updated_at": "2026-11-17T00:12:37Z",
-    "scanned_at": "2026-12-29T11:50:09.926270+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344213+00:00",
     "status": "new"
   },
   {
@@ -5953,7 +5948,7 @@
     "comments": 1,
     "created_at": "2026-11-16T04:51:41Z",
     "updated_at": "2026-11-17T00:12:35Z",
-    "scanned_at": "2026-12-29T11:50:09.926333+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344259+00:00",
     "status": "new"
   },
   {
@@ -5976,7 +5971,7 @@
     "comments": 4,
     "created_at": "2026-11-16T04:51:39Z",
     "updated_at": "2026-12-26T04:33:56Z",
-    "scanned_at": "2026-12-29T11:50:09.926409+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344308+00:00",
     "status": "new"
   },
   {
@@ -6000,7 +5995,7 @@
     "comments": 1,
     "created_at": "2026-11-15T19:55:21Z",
     "updated_at": "2026-12-20T08:25:52Z",
-    "scanned_at": "2026-12-29T11:50:09.926463+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344349+00:00",
     "status": "new"
   },
   {
@@ -6025,7 +6020,7 @@
     "comments": 4,
     "created_at": "2026-11-15T19:55:19Z",
     "updated_at": "2026-12-20T10:58:13Z",
-    "scanned_at": "2026-12-29T11:50:09.926514+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344386+00:00",
     "status": "new"
   },
   {
@@ -6050,7 +6045,7 @@
     "comments": 3,
     "created_at": "2026-11-15T19:55:16Z",
     "updated_at": "2026-12-20T08:26:02Z",
-    "scanned_at": "2026-12-29T11:50:09.926565+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344424+00:00",
     "status": "new"
   },
   {
@@ -6074,7 +6069,7 @@
     "comments": 2,
     "created_at": "2026-11-15T19:55:14Z",
     "updated_at": "2026-12-20T08:26:07Z",
-    "scanned_at": "2026-12-29T11:50:09.926615+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344462+00:00",
     "status": "new"
   },
   {
@@ -6098,7 +6093,7 @@
     "comments": 2,
     "created_at": "2026-11-15T19:55:13Z",
     "updated_at": "2026-12-20T08:26:11Z",
-    "scanned_at": "2026-12-29T11:50:09.926664+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344497+00:00",
     "status": "new"
   },
   {
@@ -6122,7 +6117,7 @@
     "comments": 2,
     "created_at": "2026-11-15T19:55:11Z",
     "updated_at": "2026-12-20T08:26:16Z",
-    "scanned_at": "2026-12-29T11:50:09.926714+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344535+00:00",
     "status": "new"
   },
   {
@@ -6146,7 +6141,7 @@
     "comments": 5,
     "created_at": "2026-11-15T19:55:09Z",
     "updated_at": "2026-12-29T10:20:36Z",
-    "scanned_at": "2026-12-29T11:50:09.926766+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344574+00:00",
     "status": "new"
   },
   {
@@ -6170,7 +6165,7 @@
     "comments": 2,
     "created_at": "2026-11-15T19:55:07Z",
     "updated_at": "2026-12-20T08:26:26Z",
-    "scanned_at": "2026-12-29T11:50:09.926820+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344631+00:00",
     "status": "new"
   },
   {
@@ -6195,7 +6190,7 @@
     "comments": 2,
     "created_at": "2026-11-15T19:55:05Z",
     "updated_at": "2026-12-28T16:38:03Z",
-    "scanned_at": "2026-12-29T11:50:09.926874+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344671+00:00",
     "status": "new"
   },
   {
@@ -6220,11 +6215,35 @@
     "comments": 3,
     "created_at": "2026-11-15T19:55:03Z",
     "updated_at": "2026-12-20T08:26:36Z",
-    "scanned_at": "2026-12-29T11:50:09.926925+00:00",
+    "scanned_at": "2026-12-29T19:22:51.344712+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000115",
+    "id": "BH-000261",
+    "title": "Long-context cache selection: retrieval heads vs streaming heads",
+    "url": "https://github.com/hanzoai/engine/issues/52",
+    "repo": "hanzoai/engine",
+    "number": 52,
+    "labels": [
+      "help wanted",
+      "bounty",
+      "p1",
+      "perf",
+      "research",
+      "hip-1346",
+      "triaged"
+    ],
+    "language": "unknown",
+    "amount_usd": null,
+    "state": "open",
+    "comments": 4,
+    "created_at": "2026-11-15T19:55:01Z",
+    "updated_at": "2026-12-28T02:40:46Z",
+    "scanned_at": "2026-12-29T19:22:51.344748+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000116",
     "title": "[Arena 35pts / $0.035] fix(soroban): replace raw fee arithmetic with checked_mul/checked_div in src/soroban_math.rs",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/103",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6244,11 +6263,11 @@
     "comments": 1,
     "created_at": "2026-11-15T07:09:10Z",
     "updated_at": "2026-11-16T11:42:39Z",
-    "scanned_at": "2026-12-29T11:50:03.146260+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796011+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000116",
+    "id": "BH-000117",
     "title": "[Arena 50pts / $0.05] test(ui): verify swap simulator DOM state with >=800x600 Before/After PNGs in src/ui/swap_preview.html",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/102",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6267,11 +6286,11 @@
     "comments": 1,
     "created_at": "2026-11-15T07:09:09Z",
     "updated_at": "2026-11-16T11:42:41Z",
-    "scanned_at": "2026-12-29T11:50:03.146284+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796027+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000117",
+    "id": "BH-000118",
     "title": "[Arena 40pts / $0.04] feat(clarity): enforce uint128 multiply-before-divide guard in contracts/sbtc_vault.clar",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/101",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6290,11 +6309,11 @@
     "comments": 1,
     "created_at": "2026-11-15T07:09:07Z",
     "updated_at": "2026-11-16T11:42:43Z",
-    "scanned_at": "2026-12-29T11:50:03.146307+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796042+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000118",
+    "id": "BH-000119",
     "title": "[Arena 30pts / $0.03] fix(x402): preserve explicitRetryable override and boundAt in src/x402_payment_guard.ts",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/100",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6314,11 +6333,11 @@
     "comments": 1,
     "created_at": "2026-11-15T07:09:05Z",
     "updated_at": "2026-12-03T05:28:22Z",
-    "scanned_at": "2026-12-29T11:50:03.146331+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796057+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000119",
+    "id": "BH-000120",
     "title": "[$2 site credit] Add a Python example that lists open bounties",
     "url": "https://github.com/andrewsiah/agentswarm-pi/issues/16",
     "repo": "andrewsiah/agentswarm-pi",
@@ -6338,11 +6357,11 @@
     "comments": 3,
     "created_at": "2026-11-13T03:32:28Z",
     "updated_at": "2026-11-16T03:41:08Z",
-    "scanned_at": "2026-12-29T11:50:03.146568+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796192+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000120",
+    "id": "BH-000121",
     "title": "[$2 site credit] Add a TypeScript example that lists open bounties",
     "url": "https://github.com/andrewsiah/agentswarm-mcp/issues/25",
     "repo": "andrewsiah/agentswarm-mcp",
@@ -6362,11 +6381,11 @@
     "comments": 2,
     "created_at": "2026-11-13T02:50:00Z",
     "updated_at": "2026-11-16T03:41:16Z",
-    "scanned_at": "2026-12-29T11:50:03.146793+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796321+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000121",
+    "id": "BH-000122",
     "title": "[$2 site credit] Add a TypeScript example that lists open bounties",
     "url": "https://github.com/andrewsiah/agentswarm-cli/issues/14",
     "repo": "andrewsiah/agentswarm-cli",
@@ -6386,11 +6405,11 @@
     "comments": 1,
     "created_at": "2026-11-13T01:02:31Z",
     "updated_at": "2026-11-13T04:31:29Z",
-    "scanned_at": "2026-12-29T11:50:03.147016+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796452+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000122",
+    "id": "BH-000123",
     "title": "[$2 site credit] Add a Python example that lists open bounties",
     "url": "https://github.com/andrewsiah/agentswarm-cli/issues/13",
     "repo": "andrewsiah/agentswarm-cli",
@@ -6410,11 +6429,11 @@
     "comments": 3,
     "created_at": "2026-11-13T00:18:47Z",
     "updated_at": "2026-11-16T11:29:14Z",
-    "scanned_at": "2026-12-29T11:50:03.147236+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796584+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000123",
+    "id": "BH-000124",
     "title": "[$2 site credit] Add a Dart example that lists open bounties",
     "url": "https://github.com/andrewsiah/agentswarm-examples/issues/46",
     "repo": "andrewsiah/agentswarm-examples",
@@ -6434,11 +6453,11 @@
     "comments": 6,
     "created_at": "2026-11-12T13:56:37Z",
     "updated_at": "2026-11-21T08:15:19Z",
-    "scanned_at": "2026-12-29T11:50:03.147467+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796738+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000124",
+    "id": "BH-000125",
     "title": "[Bounty][$0][i18n] 多语言 README：新增 한국어 / Español / Français / Deutsch / Português(BR) / Русский（一门语言一个 PR）",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/4751",
     "repo": "Ikalus1988/MisakaNet",
@@ -6461,11 +6480,11 @@
     "comments": 19,
     "created_at": "2026-11-12T13:55:20Z",
     "updated_at": "2026-12-09T10:46:23Z",
-    "scanned_at": "2026-12-29T11:50:03.147500+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796758+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000125",
+    "id": "BH-000126",
     "title": "[$2 site credit] Add a PHP example that lists open bounties",
     "url": "https://github.com/andrewsiah/agentswarm-examples/issues/45",
     "repo": "andrewsiah/agentswarm-examples",
@@ -6485,11 +6504,11 @@
     "comments": 2,
     "created_at": "2026-11-12T13:11:22Z",
     "updated_at": "2026-11-12T15:06:43Z",
-    "scanned_at": "2026-12-29T11:50:03.147720+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796888+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000126",
+    "id": "BH-000127",
     "title": "Community bounties & contributor program (open call)",
     "url": "https://github.com/coreguard-global/CoreGuard/issues/31",
     "repo": "coreguard-global/CoreGuard",
@@ -6512,11 +6531,11 @@
     "comments": 13,
     "created_at": "2026-11-10T23:09:39Z",
     "updated_at": "2026-11-11T20:53:45Z",
-    "scanned_at": "2026-12-29T11:50:03.147841+00:00",
+    "scanned_at": "2026-12-29T19:22:44.796960+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000132",
+    "id": "BH-000133",
     "title": "[$2 site credit] Add a Brazilian Portuguese README for agentswarm-pi",
     "url": "https://github.com/andrewsiah/agentswarm-pi/issues/3",
     "repo": "andrewsiah/agentswarm-pi",
@@ -6537,11 +6556,11 @@
     "comments": 1,
     "created_at": "2026-11-10T02:05:50Z",
     "updated_at": "2026-11-10T09:09:27Z",
-    "scanned_at": "2026-12-29T11:50:03.148002+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797068+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000133",
+    "id": "BH-000134",
     "title": "[$2 site credit] Add a German README for agentswarm-mcp",
     "url": "https://github.com/andrewsiah/agentswarm-mcp/issues/9",
     "repo": "andrewsiah/agentswarm-mcp",
@@ -6562,11 +6581,11 @@
     "comments": 2,
     "created_at": "2026-11-09T22:10:04Z",
     "updated_at": "2026-11-10T19:05:08Z",
-    "scanned_at": "2026-12-29T11:50:03.148094+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797129+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000134",
+    "id": "BH-000135",
     "title": "[$2 site credit] Add a German README for agentswarm-pi",
     "url": "https://github.com/andrewsiah/agentswarm-pi/issues/2",
     "repo": "andrewsiah/agentswarm-pi",
@@ -6587,11 +6606,11 @@
     "comments": 2,
     "created_at": "2026-11-09T21:32:46Z",
     "updated_at": "2026-11-10T19:25:08Z",
-    "scanned_at": "2026-12-29T11:50:03.148184+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797189+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000135",
+    "id": "BH-000136",
     "title": "[$2 site credit] Add a Spanish README for agentswarm-cli",
     "url": "https://github.com/andrewsiah/agentswarm-cli/issues/7",
     "repo": "andrewsiah/agentswarm-cli",
@@ -6612,11 +6631,11 @@
     "comments": 1,
     "created_at": "2026-11-09T19:03:16Z",
     "updated_at": "2026-11-10T00:33:41Z",
-    "scanned_at": "2026-12-29T11:50:03.148273+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797256+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000144",
+    "id": "BH-000145",
     "title": "security(validator): prevent negative overflow in checkpoint frame arithmetic",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/19",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6637,11 +6656,11 @@
     "comments": 1,
     "created_at": "2026-11-07T13:20:01Z",
     "updated_at": "2026-11-15T07:11:58Z",
-    "scanned_at": "2026-12-29T11:50:03.148423+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797349+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000145",
+    "id": "BH-000146",
     "title": "perf(validator): optimize sequence header iteration overhead in verify_sequence_gap",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/18",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6662,11 +6681,11 @@
     "comments": 1,
     "created_at": "2026-11-07T13:20:00Z",
     "updated_at": "2026-11-16T11:42:46Z",
-    "scanned_at": "2026-12-29T11:50:03.148450+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797365+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000148",
+    "id": "BH-000149",
     "title": "fix(validator): handle empty batch in validate_merkle_anchor_v2 within src/ledger_validator.py",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/15",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6687,11 +6706,11 @@
     "comments": 1,
     "created_at": "2026-11-07T13:19:56Z",
     "updated_at": "2026-11-16T11:42:48Z",
-    "scanned_at": "2026-12-29T11:50:03.148504+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797401+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000149",
+    "id": "BH-000150",
     "title": "feat(validator): add strict genesis_floor=0 check in compute_checkpoint_boundary",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/14",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6713,11 +6732,11 @@
     "comments": 1,
     "created_at": "2026-11-07T13:19:55Z",
     "updated_at": "2026-11-16T11:42:49Z",
-    "scanned_at": "2026-12-29T11:50:03.148547+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797426+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000150",
+    "id": "BH-000151",
     "title": "test(validator): add unit tests for non-monotonic sequence numbers in verify_sequence_gap",
     "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/10",
     "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -6739,11 +6758,11 @@
     "comments": 5,
     "created_at": "2026-11-07T11:43:32Z",
     "updated_at": "2026-12-19T19:59:51Z",
-    "scanned_at": "2026-12-29T11:50:03.148570+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797442+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000157",
+    "id": "BH-000158",
     "title": "[Good first issue · Nov 2026] Cover an environment nobody has — one real failure from Cursor / Gemini CLI / Copilot / OpenCode / Kiro / Hermes / OpenClaw / codewhale",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/4187",
     "repo": "Ikalus1988/MisakaNet",
@@ -6761,11 +6780,11 @@
     "comments": 28,
     "created_at": "2026-10-30T18:11:31Z",
     "updated_at": "2026-12-09T07:52:27Z",
-    "scanned_at": "2026-12-29T11:50:03.148899+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797679+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000158",
+    "id": "BH-000159",
     "title": "[Bounty] Run a real crash through fatal-guard and post the tombstone + the draft it produced",
     "url": "https://github.com/Ikalus1988/MisakaNet/issues/4013",
     "repo": "Ikalus1988/MisakaNet",
@@ -6782,11 +6801,11 @@
     "comments": 19,
     "created_at": "2026-10-28T16:31:50Z",
     "updated_at": "2026-12-09T10:46:42Z",
-    "scanned_at": "2026-12-29T11:50:03.149097+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797809+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000267",
+    "id": "BH-000268",
     "title": "Bounty Board rewire to Quantum AI App + Tracker",
     "url": "https://github.com/solorion-dev/quantum/issues/288",
     "repo": "solorion-dev/quantum",
@@ -6806,11 +6825,11 @@
     "comments": 2,
     "created_at": "2026-10-21T10:12:07Z",
     "updated_at": "2026-11-14T07:00:46Z",
-    "scanned_at": "2026-12-29T11:50:11.362752+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490514+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000160",
+    "id": "BH-000161",
     "title": "[opt-out check] American Express: marketing opt-out page says \"currently not available\"",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/417",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6827,11 +6846,11 @@
     "comments": 11,
     "created_at": "2026-10-19T17:09:22Z",
     "updated_at": "2026-11-01T09:49:44Z",
-    "scanned_at": "2026-12-29T11:50:03.149175+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797862+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000161",
+    "id": "BH-000162",
     "title": "[opt-out check] Whitepages, Inc: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/150",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6848,11 +6867,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:41:10Z",
     "updated_at": "2026-10-19T16:41:10Z",
-    "scanned_at": "2026-12-29T11:50:03.149254+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797918+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000162",
+    "id": "BH-000163",
     "title": "[opt-out check] Walla Media, LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/149",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6869,11 +6888,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:41:05Z",
     "updated_at": "2026-10-19T16:41:05Z",
-    "scanned_at": "2026-12-29T11:50:03.149327+00:00",
+    "scanned_at": "2026-12-29T19:22:44.797970+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000163",
+    "id": "BH-000164",
     "title": "[opt-out check] Virtual Marketing LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/148",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6890,11 +6909,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:41:01Z",
     "updated_at": "2026-10-19T16:41:01Z",
-    "scanned_at": "2026-12-29T11:50:03.149420+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798023+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000164",
+    "id": "BH-000165",
     "title": "[opt-out check] Vendelux, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/146",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6911,11 +6930,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:40:52Z",
     "updated_at": "2026-10-19T16:40:52Z",
-    "scanned_at": "2026-12-29T11:50:03.149494+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798075+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000165",
+    "id": "BH-000166",
     "title": "[opt-out check] USPeopleSearch.com, LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/144",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6932,11 +6951,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:40:48Z",
     "updated_at": "2026-10-19T16:40:48Z",
-    "scanned_at": "2026-12-29T11:50:03.149568+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798127+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000166",
+    "id": "BH-000167",
     "title": "[opt-out check] UNMASK, LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/143",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6953,11 +6972,11 @@
     "comments": 1,
     "created_at": "2026-10-19T16:40:44Z",
     "updated_at": "2026-10-21T15:51:13Z",
-    "scanned_at": "2026-12-29T11:50:03.149640+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798176+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000167",
+    "id": "BH-000168",
     "title": "[opt-out check] TruthFinder, LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/142",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6974,11 +6993,11 @@
     "comments": 1,
     "created_at": "2026-10-19T16:40:39Z",
     "updated_at": "2026-10-21T15:53:37Z",
-    "scanned_at": "2026-12-29T11:50:03.149717+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798230+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000168",
+    "id": "BH-000169",
     "title": "[opt-out check] Truthed, Inc: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/141",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -6995,11 +7014,11 @@
     "comments": 1,
     "created_at": "2026-10-19T16:40:34Z",
     "updated_at": "2026-10-21T15:54:39Z",
-    "scanned_at": "2026-12-29T11:50:03.149791+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798280+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000169",
+    "id": "BH-000170",
     "title": "[opt-out check] TRUSTID, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/140",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7016,11 +7035,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:40:29Z",
     "updated_at": "2026-10-21T15:58:31Z",
-    "scanned_at": "2026-12-29T11:50:03.149863+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798335+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000170",
+    "id": "BH-000171",
     "title": "[opt-out check] TransUnion Risk and Alternative Data Solutions, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/137",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7037,11 +7056,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:40:16Z",
     "updated_at": "2026-10-19T16:40:16Z",
-    "scanned_at": "2026-12-29T11:50:03.149939+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798387+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000171",
+    "id": "BH-000172",
     "title": "[opt-out check] TransUnion Interactive, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/136",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7058,11 +7077,11 @@
     "comments": 1,
     "created_at": "2026-10-19T16:40:11Z",
     "updated_at": "2026-10-21T15:59:22Z",
-    "scanned_at": "2026-12-29T11:50:03.150013+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798438+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000172",
+    "id": "BH-000173",
     "title": "[opt-out check] TransUnion Digital LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/135",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7079,11 +7098,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:40:07Z",
     "updated_at": "2026-10-22T02:53:24Z",
-    "scanned_at": "2026-12-29T11:50:03.150085+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798487+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000173",
+    "id": "BH-000174",
     "title": "[opt-out check] Trans Union LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/134",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7100,11 +7119,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:40:03Z",
     "updated_at": "2026-10-22T02:42:18Z",
-    "scanned_at": "2026-12-29T11:50:03.150167+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798544+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000174",
+    "id": "BH-000175",
     "title": "[opt-out check] TechTarget, Inc: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/132",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7121,11 +7140,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:39:54Z",
     "updated_at": "2026-10-22T02:30:28Z",
-    "scanned_at": "2026-12-29T11:50:03.150243+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798611+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000175",
+    "id": "BH-000176",
     "title": "[opt-out check] Task Genie, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/131",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7142,11 +7161,11 @@
     "comments": 5,
     "created_at": "2026-10-19T16:39:49Z",
     "updated_at": "2026-10-23T08:49:10Z",
-    "scanned_at": "2026-12-29T11:50:03.150315+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798664+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000176",
+    "id": "BH-000177",
     "title": "[opt-out check] Seamless Contacts, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/129",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7163,11 +7182,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:39:40Z",
     "updated_at": "2026-10-22T01:56:41Z",
-    "scanned_at": "2026-12-29T11:50:03.150401+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798716+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000177",
+    "id": "BH-000178",
     "title": "[opt-out check] S&P Global Inc: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/127",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7184,11 +7203,11 @@
     "comments": 1,
     "created_at": "2026-10-19T16:39:31Z",
     "updated_at": "2026-10-23T11:44:56Z",
-    "scanned_at": "2026-12-29T11:50:03.150474+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798767+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000178",
+    "id": "BH-000179",
     "title": "[opt-out check] RELX Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/125",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7205,11 +7224,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:39:22Z",
     "updated_at": "2026-10-23T12:37:46Z",
-    "scanned_at": "2026-12-29T11:50:03.150551+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798819+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000179",
+    "id": "BH-000180",
     "title": "[opt-out check] REAL INTENT INC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/123",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7226,11 +7245,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:39:14Z",
     "updated_at": "2026-10-23T12:26:12Z",
-    "scanned_at": "2026-12-29T11:50:03.150624+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798870+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000180",
+    "id": "BH-000181",
     "title": "[opt-out check] Quad Graphics, Inc.: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/121",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7247,11 +7266,11 @@
     "comments": 2,
     "created_at": "2026-10-19T16:39:05Z",
     "updated_at": "2026-10-23T12:14:54Z",
-    "scanned_at": "2026-12-29T11:50:03.150697+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798921+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000181",
+    "id": "BH-000182",
     "title": "[opt-out check] PitchBook Data Inc: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/118",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7268,11 +7287,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:38:51Z",
     "updated_at": "2026-10-19T16:38:51Z",
-    "scanned_at": "2026-12-29T11:50:03.150770+00:00",
+    "scanned_at": "2026-12-29T19:22:44.798972+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000182",
+    "id": "BH-000183",
     "title": "[opt-out check] Peoplewhiz, Inc: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/117",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7289,11 +7308,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:38:47Z",
     "updated_at": "2026-10-19T16:38:47Z",
-    "scanned_at": "2026-12-29T11:50:03.150849+00:00",
+    "scanned_at": "2026-12-29T19:22:44.799027+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000183",
+    "id": "BH-000184",
     "title": "[opt-out check] PeoplefindersDaaS: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/116",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7310,11 +7329,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:38:43Z",
     "updated_at": "2026-10-19T16:38:43Z",
-    "scanned_at": "2026-12-29T11:50:03.150921+00:00",
+    "scanned_at": "2026-12-29T19:22:44.799077+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000184",
+    "id": "BH-000185",
     "title": "[opt-out check] Peoplefinders, LLC: confirm the opt-out route works",
     "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/115",
     "repo": "lizTheDeveloper/privacy-the-game",
@@ -7331,11 +7350,11 @@
     "comments": 0,
     "created_at": "2026-10-19T16:38:38Z",
     "updated_at": "2026-10-19T16:38:38Z",
-    "scanned_at": "2026-12-29T11:50:03.150995+00:00",
+    "scanned_at": "2026-12-29T19:22:44.799140+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000268",
+    "id": "BH-000269",
     "title": "[FEATURE] Extend Cypress e2e coverage to the rest of the site",
     "url": "https://github.com/asyncapi/conference-website/issues/1097",
     "repo": "asyncapi/conference-website",
@@ -7350,11 +7369,11 @@
     "comments": 16,
     "created_at": "2026-10-08T09:00:33Z",
     "updated_at": "2026-12-23T04:28:16Z",
-    "scanned_at": "2026-12-29T11:50:11.362939+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490693+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000269",
+    "id": "BH-000270",
     "title": "Bug: vista deploy still breaks static hosts and platform adapters",
     "url": "https://github.com/Mantitup-Org/vista/issues/62",
     "repo": "Mantitup-Org/vista",
@@ -7370,11 +7389,11 @@
     "comments": 25,
     "created_at": "2026-09-20T18:51:07Z",
     "updated_at": "2026-12-14T09:13:06Z",
-    "scanned_at": "2026-12-29T11:50:11.363035+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490762+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000270",
+    "id": "BH-000271",
     "title": "Bounty: hunt bugs across the entire Vista framework",
     "url": "https://github.com/Mantitup-Org/vista/issues/61",
     "repo": "Mantitup-Org/vista",
@@ -7389,11 +7408,11 @@
     "comments": 23,
     "created_at": "2026-09-20T18:51:05Z",
     "updated_at": "2026-12-12T16:08:33Z",
-    "scanned_at": "2026-12-29T11:50:11.363102+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490809+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000271",
+    "id": "BH-000272",
     "title": "Debug bounty from VS Code (Zimb/zimb)",
     "url": "https://github.com/Zimb/bounty/issues/6",
     "repo": "Zimb/bounty",
@@ -7409,11 +7428,11 @@
     "comments": 5,
     "created_at": "2026-09-17T08:44:01Z",
     "updated_at": "2026-11-14T06:48:49Z",
-    "scanned_at": "2026-12-29T11:50:11.363256+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490913+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000272",
+    "id": "BH-000273",
     "title": "test issue",
     "url": "https://github.com/Zimb/bounty/issues/1",
     "repo": "Zimb/bounty",
@@ -7429,11 +7448,11 @@
     "comments": 10,
     "created_at": "2026-09-17T05:07:41Z",
     "updated_at": "2026-09-18T14:56:26Z",
-    "scanned_at": "2026-12-29T11:50:11.363300+00:00",
+    "scanned_at": "2026-12-29T19:22:52.490944+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000273",
+    "id": "BH-000274",
     "title": "Etapa 5: flujo de propuesta y moderacion de mapas de usuario",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/25",
     "repo": "Bitcoindefi/OpenAO",
@@ -7455,11 +7474,11 @@
     "comments": 20,
     "created_at": "2026-08-16T17:49:36Z",
     "updated_at": "2026-11-14T07:36:49Z",
-    "scanned_at": "2026-12-29T11:50:11.363411+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491027+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000274",
+    "id": "BH-000275",
     "title": "Etapa 5: espacio aislado de mapas de usuario con propiedad y cuotas",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/24",
     "repo": "Bitcoindefi/OpenAO",
@@ -7481,11 +7500,11 @@
     "comments": 11,
     "created_at": "2026-08-16T17:49:34Z",
     "updated_at": "2026-11-14T07:37:43Z",
-    "scanned_at": "2026-12-29T11:50:11.363497+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491097+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000275",
+    "id": "BH-000276",
     "title": "Etapa 2: importar y exportar mapas del editor oficial de escritorio",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/23",
     "repo": "Bitcoindefi/OpenAO",
@@ -7507,11 +7526,11 @@
     "comments": 6,
     "created_at": "2026-08-16T17:33:11Z",
     "updated_at": "2026-11-14T07:09:58Z",
-    "scanned_at": "2026-12-29T11:50:11.363573+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491158+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000276",
+    "id": "BH-000277",
     "title": "Soporte mobile: hoy el juego no se puede jugar desde un celular",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/21",
     "repo": "Bitcoindefi/OpenAO",
@@ -7533,11 +7552,11 @@
     "comments": 2,
     "created_at": "2026-08-16T17:32:28Z",
     "updated_at": "2026-11-14T07:09:20Z",
-    "scanned_at": "2026-12-29T11:50:11.363685+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491246+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000277",
+    "id": "BH-000278",
     "title": "Rendimiento del cliente: mapa completo en memoria, sin limite de FPS y prefetch sin tope",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/20",
     "repo": "Bitcoindefi/OpenAO",
@@ -7558,11 +7577,11 @@
     "comments": 6,
     "created_at": "2026-08-16T17:32:27Z",
     "updated_at": "2026-11-14T07:09:40Z",
-    "scanned_at": "2026-12-29T11:50:11.363775+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491318+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000278",
+    "id": "BH-000279",
     "title": "El build de Docker produce un frontend sin mapas: el mundo no se dibuja",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/19",
     "repo": "Bitcoindefi/OpenAO",
@@ -7583,11 +7602,11 @@
     "comments": 19,
     "created_at": "2026-08-16T17:31:20Z",
     "updated_at": "2026-11-14T07:08:41Z",
-    "scanned_at": "2026-12-29T11:50:11.363847+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491377+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000279",
+    "id": "BH-000280",
     "title": "No hay reconexion automatica: si se corta la conexion hay que recargar la pagina",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/18",
     "repo": "Bitcoindefi/OpenAO",
@@ -7608,11 +7627,11 @@
     "comments": 9,
     "created_at": "2026-08-16T17:31:19Z",
     "updated_at": "2026-11-14T07:09:00Z",
-    "scanned_at": "2026-12-29T11:50:11.363948+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491447+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000280",
+    "id": "BH-000281",
     "title": "Research: como editan mapas los otros proyectos de Argentum Online",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/14",
     "repo": "Bitcoindefi/OpenAO",
@@ -7635,11 +7654,11 @@
     "comments": 32,
     "created_at": "2026-08-16T17:15:26Z",
     "updated_at": "2026-11-02T09:25:11Z",
-    "scanned_at": "2026-12-29T11:50:11.364017+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491502+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000281",
+    "id": "BH-000282",
     "title": "Etapa 4: editor visual de mapas dentro del juego",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/13",
     "repo": "Bitcoindefi/OpenAO",
@@ -7661,11 +7680,11 @@
     "comments": 12,
     "created_at": "2026-08-16T17:15:24Z",
     "updated_at": "2026-12-17T13:25:38Z",
-    "scanned_at": "2026-12-29T11:50:11.364086+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491560+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000282",
+    "id": "BH-000283",
     "title": "Etapa 3: log de auditoria, deshacer y rollback de mapas",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/12",
     "repo": "Bitcoindefi/OpenAO",
@@ -7687,11 +7706,11 @@
     "comments": 2,
     "created_at": "2026-08-16T17:15:23Z",
     "updated_at": "2026-08-18T13:53:30Z",
-    "scanned_at": "2026-12-29T11:50:11.364146+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491622+00:00",
     "status": "new"
   },
   {
-    "id": "BH-000283",
+    "id": "BH-000284",
     "title": "Etapa 3: publicar mapas en vivo sin reiniciar el server",
     "url": "https://github.com/Bitcoindefi/OpenAO/issues/11",
     "repo": "Bitcoindefi/OpenAO",
@@ -7713,7 +7732,33 @@
     "comments": 5,
     "created_at": "2026-08-16T17:15:21Z",
     "updated_at": "2026-11-02T18:06:34Z",
-    "scanned_at": "2026-12-29T11:50:11.364212+00:00",
+    "scanned_at": "2026-12-29T19:22:52.491679+00:00",
+    "status": "new"
+  },
+  {
+    "id": "BH-000285",
+    "title": "Etapa 2: edicion de salidas entre mapas",
+    "url": "https://github.com/Bitcoindefi/OpenAO/issues/10",
+    "repo": "Bitcoindefi/OpenAO",
+    "number": 10,
+    "labels": [
+      "enhancement",
+      "modo-construccion",
+      "etapa-2-mundo",
+      "bounty",
+      "grantfox",
+      "reward-50-usd",
+      "Maybe Rewarded",
+      "GrantFox OSS",
+      "Third Campaign"
+    ],
+    "language": "unknown",
+    "amount_usd": null,
+    "state": "open",
+    "comments": 7,
+    "created_at": "2026-08-16T17:15:09Z",
+    "updated_at": "2026-10-11T15:48:09Z",
+    "scanned_at": "2026-12-29T19:22:52.491723+00:00",
     "status": "new"
   }
 ]
